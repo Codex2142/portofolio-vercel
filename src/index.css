@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply font-body bg-background text-primary antialiased dark:bg-dark dark:text-gray-100;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading;
+  }
+
+  code,
+  pre,
+  kbd {
+    @apply font-code;
+  }
+
+  ::selection {
+    @apply bg-accent/20;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .prose-doc {
+    @apply space-y-4 text-gray-700 dark:text-gray-300;
+  }
+
+  .prose-doc h2 {
+    @apply mb-4 mt-8 text-xl font-semibold text-primary first:mt-0 dark:text-gray-100;
+  }
+
+  .prose-doc h3 {
+    @apply mb-3 mt-6 text-lg font-semibold text-primary dark:text-gray-100;
+  }
+
+  .prose-doc p {
+    @apply leading-relaxed;
+  }
+
+  .prose-doc ul,
+  .prose-doc ol {
+    @apply list-disc space-y-2 pl-5;
+  }
+
+  .prose-doc ol {
+    @apply list-decimal;
+  }
+
+  .prose-doc a {
+    @apply text-accent underline underline-offset-4 hover:opacity-80;
+  }
+
+  .prose-doc strong {
+    @apply font-semibold text-primary dark:text-gray-100;
+  }
+
+  .prose-doc blockquote {
+    @apply border-l-2 border-accent/40 pl-4 italic;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-full border-2 border-solid border-transparent bg-gray-300 bg-clip-padding dark:bg-gray-700;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-gray-600;
+}

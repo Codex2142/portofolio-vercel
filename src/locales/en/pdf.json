@@ -1,0 +1,13 @@
+{
+  "title": "Professional Resume",
+  "description": "Download my professional resume in PDF format, optimized for ATS systems.",
+  "download": "Download Resume PDF",
+  "preparing": "Preparing PDF...",
+  "sections": {
+    "summary": "Professional Summary",
+    "experience": "Experience",
+    "skills": "Skills",
+    "projects": "Featured Projects",
+    "contact": "Contact"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Akbar Muhammad Sadat | Portofolio Engineering",
+    "description": "Backend Engineer, AI Engineer, dan IoT Developer. Membangun sistem yang skalabel dengan passion pada perangkat lunak yang bersih dan terdokumentasi."
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek",
+    "publication": "Publikasi",
+    "resume": "Resume",
+    "contact": "Kontak",
+    "resumePdf": "Resume PDF"
+  },
+  "footer": {
+    "rights": "Hak cipta dilindungi."
+  },
+  "aria": {
+    "github": "Profil GitHub",
+    "email": "Kirim email",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu"
+  },
+  "buttons": {
+    "viewProjects": "Lihat Proyek",
+    "downloadPortfolio": "Unduh Portofolio",
+    "readCaseStudy": "Baca Studi Kasus",
+    "readMore": "Baca Selengkapnya",
+    "viewCaseStudy": "Lihat Studi Kasus",
+    "readArticle": "Baca Artikel",
+    "verifyCredential": "Verifikasi Sertifikat",
+    "sendEmail": "Kirim Email",
+    "downloadResume": "Unduh Resume PDF",
+    "backToProjects": "Kembali ke Proyek",
+    "goHome": "Ke Beranda",
+    "goBack": "Kembali",
+    "liveDemo": "Demo Langsung"
+  },
+  "status": {
+    "completed": "selesai",
+    "inProgress": "berlangsung",
+    "archived": "diarsipkan",
+    "implemented": "diimplementasikan",
+    "planned": "direncanakan"
+  },
+  "skillLevel": {
+    "expert": "Ahli",
+    "advanced": "Mahir",
+    "intermediate": "Menengah",
+    "beginner": "Pemula"
+  },
+  "skillCategory": {
+    "languages": "Bahasa Pemrograman",
+    "backend": "Framework Backend",
+    "database": "Database",
+    "cloudDevops": "Cloud & DevOps",
+    "aiMl": "AI/ML",
+    "iot": "IoT"
+  },
+  "profile": {
+    "bio": "Engineer yang antusias dengan keahlian dalam membangun sistem backend yang skalabel, solusi AI, dan aplikasi IoT. Berfokus pada pembuatan perangkat lunak yang efisien, mudah dirawat, dan terdokumentasi dengan baik.",
+    "summary": "Profesional engineering dengan pengalaman langsung dalam mengembangkan aplikasi siap produksi. Spesialisasi pada arsitektur backend, integrasi machine learning, dan sistem IoT. Berkomitmen menulis kode yang bersih dan dokumentasi yang lengkap."
+  },
+  "loading": "Memuat...",
+  "notFound": {
+    "title": "Halaman Tidak Ditemukan",
+    "desc": "Halaman yang Anda cari tidak ada atau telah dipindahkan."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Experience",
+  "achievements": "Key Achievements",
+  "technologies": "Technologies",
+  "items": {
+    "exp-1": {
+      "description": "Leading backend development for enterprise applications, designing scalable microservices architecture, and mentoring junior developers.",
+      "achievements": [
+        "Designed and implemented microservices architecture serving 1M+ daily active users",
+        "Reduced API response time by 60% through optimization and caching strategies",
+        "Established CI/CD pipelines reducing deployment time from hours to minutes",
+        "Led team of 5 engineers in delivering critical business features"
+      ]
+    },
+    "exp-2": {
+      "description": "Developed full-stack web applications for various clients, from MVP to production-ready systems.",
+      "achievements": [
+        "Built booking system handling 10,000+ monthly transactions",
+        "Implemented real-time notification system using WebSocket",
+        "Created automated testing suite with 85% code coverage"
+      ]
+    }
+  }
+}

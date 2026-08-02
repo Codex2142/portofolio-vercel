@@ -1,0 +1,243 @@
+{
+  "list": {
+    "title": "Projects",
+    "description": "A collection of engineering projects showcasing backend development, IoT systems, and AI solutions."
+  },
+  "detail": {
+    "backToProjects": "Back to Projects",
+    "notFound": "Project Not Found",
+    "notFoundDesc": "The project you're looking for doesn't exist.",
+    "liveDemo": "Live Demo",
+    "onThisPage": "On this page",
+    "type": "Type",
+    "docs": "Docs",
+    "challenge": "Challenge",
+    "solution": "Solution",
+    "sections": {
+      "overview": "Overview",
+      "problem": "Problem",
+      "objectives": "Objectives",
+      "architecture": "Architecture",
+      "features": "Features",
+      "database": "Database",
+      "api": "API",
+      "performance": "Performance",
+      "challenges": "Challenges",
+      "lessons": "Lessons Learned",
+      "iot": "Hardware & IoT",
+      "future": "Future Improvements",
+      "gallery": "Gallery",
+      "code": "Implementation"
+    },
+    "table": {
+      "column": "Column",
+      "type": "Type",
+      "constraints": "Constraints"
+    },
+    "performance": {
+      "responseTime": "Response Time",
+      "throughput": "Throughput",
+      "uptime": "Uptime"
+    },
+    "iot": {
+      "hardware": "Hardware Components",
+      "sensors": "Sensors",
+      "pinMapping": "Pin Mapping",
+      "powerSupply": "Power Supply",
+      "cloudIntegration": "Cloud Integration"
+    }
+  },
+  "content": {
+    "booking-system": {
+      "shortDescription": "Enterprise-grade booking platform with real-time availability, automated scheduling, and payment integration.",
+      "description": "A comprehensive booking system designed for service-based businesses. Features real-time availability updates, automated appointment reminders, multi-location support, and seamless payment processing.",
+      "overview": "The Smart Booking System is a full-stack application built to handle high-volume appointment scheduling for service businesses. It processes over 10,000 bookings monthly with 99.9% uptime.",
+      "problem": "Service businesses struggled with double-bookings, missed appointments, and inefficient scheduling processes. Existing solutions were either too expensive or lacked necessary customization options.",
+      "objectives": [
+        "Reduce booking conflicts by 95%",
+        "Automate appointment reminders via SMS and email",
+        "Support multi-location and multi-staff management",
+        "Integrate with popular payment gateways",
+        "Provide real-time availability updates"
+      ],
+      "architecture": {
+        "description": "Microservices architecture with separate services for booking, payments, notifications, and user management.",
+        "components": [
+          {
+            "name": "API Gateway",
+            "description": "Single entry point handling authentication, rate limiting, and request routing"
+          },
+          {
+            "name": "Booking Service",
+            "description": "Core booking logic with availability management"
+          },
+          {
+            "name": "Notification Service",
+            "description": "Handles SMS and email notifications via queues"
+          },
+          {
+            "name": "Payment Service",
+            "description": "Payment processing and invoice generation"
+          }
+        ]
+      },
+      "features": [
+        {
+          "title": "Real-time Availability",
+          "description": "Live calendar updates with timezone support"
+        },
+        {
+          "title": "Automated Reminders",
+          "description": "SMS and email reminders 24h and 1h before appointments"
+        },
+        {
+          "title": "Payment Integration",
+          "description": "Stripe integration for deposits and full payments"
+        },
+        {
+          "title": "Staff Management",
+          "description": "Role-based access and scheduling for multiple staff members"
+        },
+        {
+          "title": "Analytics Dashboard",
+          "description": "Revenue and booking analytics with export functionality"
+        }
+      ],
+      "database": {
+        "schema": "Normalized schema with separate tables for bookings, customers, services, and staff",
+        "tables": [
+          "Stores all booking records with status tracking"
+        ]
+      },
+      "api": {
+        "endpoints": [
+          "Get available time slots for a service",
+          "Create a new booking",
+          "Update booking details or status",
+          "Cancel a booking"
+        ]
+      },
+      "challenges": [
+        {
+          "title": "Timezone Handling",
+          "description": "Users booking from different timezones caused scheduling conflicts.",
+          "solution": "Implemented UTC storage with client-side timezone conversion and explicit timezone selection during booking."
+        },
+        {
+          "title": "Concurrent Bookings",
+          "description": "Race conditions when multiple users tried to book the same slot.",
+          "solution": "Implemented optimistic locking with Redis distributed locks for critical booking operations."
+        }
+      ],
+      "lessonsLearned": [
+        "Distributed locking is essential for high-traffic booking systems",
+        "Clear timezone communication prevents most scheduling disputes",
+        "Queue-based notifications scale better than direct calls",
+        "Comprehensive logging saves hours during production issues"
+      ],
+      "futureImprovements": [
+        "Add AI-powered scheduling optimization",
+        "Implement video consultation integration",
+        "Build mobile app with push notifications",
+        "Add multi-language support"
+      ]
+    },
+    "smart-hydroponic": {
+      "shortDescription": "IoT-based automated hydroponic farming with real-time monitoring, automated nutrient dosing, and mobile app control.",
+      "description": "An intelligent hydroponic system that automates plant cultivation through IoT sensors, automated nutrient management, and machine learning-based growth optimization.",
+      "overview": "Smart Hydroponic is an end-to-end IoT solution for automated soilless farming. It monitors pH, EC, temperature, humidity, and light levels, automatically adjusting nutrient solutions for optimal plant growth.",
+      "problem": "Traditional hydroponic farming requires constant manual monitoring and adjustment. Small errors in nutrient levels can destroy entire crops, making it risky for beginners and time-consuming for experts.",
+      "objectives": [
+        "Automate nutrient dosing based on real-time sensor data",
+        "Provide mobile app for remote monitoring and control",
+        "Use ML to predict optimal growing conditions",
+        "Reduce water usage by 90% compared to traditional farming",
+        "Enable beginner-friendly operation with automated alerts"
+      ],
+      "architecture": {
+        "description": "Edge computing architecture with ESP32 controllers, MQTT communication, and cloud backend for data analysis.",
+        "components": [
+          {
+            "name": "Sensor Nodes",
+            "description": "ESP32-based nodes collecting pH, EC, temperature, humidity data"
+          },
+          {
+            "name": "MQTT Broker",
+            "description": "Message broker for real-time sensor data transmission"
+          },
+          {
+            "name": "Backend API",
+            "description": "Data processing, storage, and ML inference"
+          },
+          {
+            "name": "Mobile App",
+            "description": "Cross-platform app for monitoring and control"
+          }
+        ]
+      },
+      "features": [
+        {
+          "title": "Real-time Monitoring",
+          "description": "Live sensor data with historical trends"
+        },
+        {
+          "title": "Auto Nutrient Dosing",
+          "description": "Automated pH and EC adjustment"
+        },
+        {
+          "title": "Growth Prediction",
+          "description": "ML-based yield estimation"
+        },
+        {
+          "title": "Alert System",
+          "description": "Push notifications for critical conditions"
+        },
+        {
+          "title": "Remote Control",
+          "description": "Control pumps and lights from mobile app"
+        }
+      ],
+      "challenges": [
+        {
+          "title": "Sensor Calibration",
+          "description": "pH and EC sensors drifted over time, affecting accuracy.",
+          "solution": "Implemented automatic calibration routines and periodic recalibration reminders."
+        },
+        {
+          "title": "Network Reliability",
+          "description": "WiFi connectivity issues in greenhouse environments.",
+          "solution": "Added offline mode with local storage and sync when connection restored."
+        }
+      ],
+      "lessonsLearned": [
+        "Sensor redundancy is crucial for critical measurements",
+        "Offline-first design is essential for IoT applications",
+        "User-friendly calibration process reduces support burden",
+        "Modular hardware design enables easier repairs and upgrades"
+      ],
+      "futureImprovements": [
+        "Add computer vision for plant health monitoring",
+        "Implement predictive maintenance for equipment",
+        "Expand to support multiple crop types with specific profiles"
+      ],
+      "iotDetails": {
+        "powerSupply": "12V 5A power supply with 5V buck converter for ESP32",
+        "cloudIntegration": "AWS IoT Core for secure MQTT communication and data storage in DynamoDB",
+        "hardware": [
+          { "description": "Main microcontroller" },
+          { "description": "Analog pH measurement" },
+          { "description": "Electrical conductivity measurement" },
+          { "description": "Temperature and humidity sensor" },
+          { "description": "Nutrient dosing" },
+          { "description": "Pump and light control" }
+        ],
+        "sensors": [
+          { "purpose": "Measure solution acidity" },
+          { "purpose": "Measure nutrient concentration" },
+          { "purpose": "Monitor temperature and humidity" },
+          { "purpose": "Detect low water conditions" }
+        ]
+      }
+    }
+  }
+}

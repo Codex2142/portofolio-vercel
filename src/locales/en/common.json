@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "title": "Akbar Muhammad Sadat | Engineering Portfolio",
+    "description": "Backend Engineer, AI Engineer, and IoT Developer. Building scalable systems with a passion for clean, documented software."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "publication": "Publication",
+    "resume": "Resume",
+    "contact": "Contact",
+    "resumePdf": "Resume PDF"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "aria": {
+    "github": "GitHub profile",
+    "email": "Send email",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "buttons": {
+    "viewProjects": "View Projects",
+    "downloadPortfolio": "Download Portfolio",
+    "readCaseStudy": "Read Case Study",
+    "readMore": "Read More",
+    "viewCaseStudy": "View Case Study",
+    "readArticle": "Read Article",
+    "verifyCredential": "Verify Credential",
+    "sendEmail": "Send Email",
+    "downloadResume": "Download Resume PDF",
+    "backToProjects": "Back to Projects",
+    "goHome": "Go Home",
+    "goBack": "Go Back",
+    "liveDemo": "Live Demo"
+  },
+  "status": {
+    "completed": "completed",
+    "inProgress": "in-progress",
+    "archived": "archived",
+    "implemented": "implemented",
+    "planned": "planned"
+  },
+  "skillLevel": {
+    "expert": "Expert",
+    "advanced": "Advanced",
+    "intermediate": "Intermediate",
+    "beginner": "Beginner"
+  },
+  "skillCategory": {
+    "languages": "Programming Languages",
+    "backend": "Backend Frameworks",
+    "database": "Database",
+    "cloudDevops": "Cloud & DevOps",
+    "aiMl": "AI/ML",
+    "iot": "IoT"
+  },
+  "profile": {
+    "bio": "Passionate engineer with expertise in building scalable backend systems, AI solutions, and IoT applications. Focused on creating efficient, maintainable, and well-documented software.",
+    "summary": "Engineering professional with hands-on experience in developing production-ready applications. Specialized in backend architecture, machine learning integration, and IoT systems. Committed to writing clean code and comprehensive documentation."
+  },
+  "loading": "Loading...",
+  "notFound": {
+    "title": "Page Not Found",
+    "desc": "The page you're looking for doesn't exist or has been moved."
+  }
+}

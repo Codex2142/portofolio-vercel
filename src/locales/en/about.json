@@ -1,0 +1,9 @@
+{
+  "title": "About",
+  "background": "Background",
+  "contactInfo": "Contact Information",
+  "labels": {
+    "email": "Email",
+    "location": "Location"
+  }
+}

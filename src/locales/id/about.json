@@ -1,0 +1,9 @@
+{
+  "title": "Tentang",
+  "background": "Latar Belakang",
+  "contactInfo": "Informasi Kontak",
+  "labels": {
+    "email": "Email",
+    "location": "Lokasi"
+  }
+}

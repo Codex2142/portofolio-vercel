@@ -1,0 +1,13 @@
+{
+  "title": "Resume Profesional",
+  "description": "Unduh resume profesional saya dalam format PDF, dioptimalkan untuk sistem ATS.",
+  "download": "Unduh Resume PDF",
+  "preparing": "Menyiapkan PDF...",
+  "sections": {
+    "summary": "Ringkasan Profesional",
+    "experience": "Pengalaman",
+    "skills": "Keahlian",
+    "projects": "Proyek Unggulan",
+    "contact": "Kontak"
+  }
+}

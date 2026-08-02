@@ -1,0 +1,14 @@
+{
+  "title": "Publikasi",
+  "readArticle": "Baca Artikel",
+  "items": {
+    "pub-1": {
+      "description": "Panduan lengkap merancang dan mengimplementasikan arsitektur microservices menggunakan Go, mencakup service discovery, load balancing, dan fault tolerance.",
+      "tags": ["Go", "Microservices", "Arsitektur"]
+    },
+    "pub-2": {
+      "description": "Tutorial langkah demi langkah membangun pipeline data IoT yang andal menggunakan MQTT, Kafka, dan database time-series.",
+      "tags": ["IoT", "MQTT", "Kafka", "Pipeline Data"]
+    }
+  }
+}

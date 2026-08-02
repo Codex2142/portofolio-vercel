@@ -1,0 +1,219 @@
+{
+  "list": {
+    "title": "Proyek",
+    "description": "Kumpulan proyek engineering yang menampilkan pengembangan backend, sistem IoT, dan solusi AI."
+  },
+  "detail": {
+    "backToProjects": "Kembali ke Proyek",
+    "notFound": "Proyek Tidak Ditemukan",
+    "notFoundDesc": "Proyek yang Anda cari tidak ada.",
+    "liveDemo": "Demo Langsung",
+    "onThisPage": "Di halaman ini",
+    "type": "Tipe",
+    "docs": "Dokumentasi",
+    "challenge": "Tantangan",
+    "solution": "Solusi",
+    "sections": {
+      "overview": "Ringkasan",
+      "problem": "Masalah",
+      "objectives": "Tujuan",
+      "architecture": "Arsitektur",
+      "features": "Fitur",
+      "database": "Database",
+      "api": "API",
+      "performance": "Performa",
+      "challenges": "Tantangan",
+      "lessons": "Pelajaran yang Dipetik",
+      "iot": "Hardware & IoT",
+      "future": "Perbaikan di Masa Depan",
+      "gallery": "Galeri",
+      "code": "Implementasi"
+    },
+    "table": {
+      "column": "Kolom",
+      "type": "Tipe",
+      "constraints": "Konstrain"
+    },
+    "performance": {
+      "responseTime": "Waktu Respons",
+      "throughput": "Throughput",
+      "uptime": "Uptime"
+    },
+    "iot": {
+      "hardware": "Komponen Hardware",
+      "sensors": "Sensor",
+      "pinMapping": "Pemetaan Pin",
+      "powerSupply": "Catu Daya",
+      "cloudIntegration": "Integrasi Cloud"
+    }
+  },
+  "content": {
+    "booking-system": {
+      "shortDescription": "Platform booking kelas enterprise dengan ketersediaan real-time, penjadwalan otomatis, dan integrasi pembayaran.",
+      "description": "Sistem booking komprehensif yang dirancang untuk bisnis berbasis layanan. Menampilkan pembaruan ketersediaan real-time, pengingat janji temu otomatis, dukungan multi-lokasi, dan pemrosesan pembayaran yang mulus.",
+      "overview": "Sistem Booking Cerdas adalah aplikasi full-stack yang dibangun untuk menangani penjadwalan janji temu volume tinggi untuk bisnis layanan. Ini memproses lebih dari 10.000 pemesanan setiap bulan dengan uptime 99,9%.",
+      "problem": "Bisnis layanan kesulitan dengan double-booking, janji temu yang terlewat, dan proses penjadwalan yang tidak efisien. Solusi yang ada terlalu mahal atau tidak memiliki opsi kustomisasi yang diperlukan.",
+      "objectives": [
+        "Mengurangi konflik pemesanan sebesar 95%",
+        "Mengotomatiskan pengingat janji temu melalui SMS dan email",
+        "Mendukung manajemen multi-lokasi dan multi-staf",
+        "Mengintegrasikan dengan gateway pembayaran populer",
+        "Menyediakan pembaruan ketersediaan real-time"
+      ],
+      "architecture": {
+        "description": "Arsitektur microservices dengan layanan terpisah untuk booking, pembayaran, notifikasi, dan manajemen pengguna.",
+        "components": [
+          { "name": "API Gateway", "description": "Titik masuk tunggal yang menangani autentikasi, pembatasan laju, dan perutean permintaan" },
+          { "name": "Layanan Booking", "description": "Logika booking inti dengan manajemen ketersediaan" },
+          { "name": "Layanan Notifikasi", "description": "Menangani notifikasi SMS dan email melalui antrean" },
+          { "name": "Layanan Pembayaran", "description": "Pemrosesan pembayaran dan pembuatan faktur" }
+        ]
+      },
+      "features": [
+        {
+          "title": "Ketersediaan Real-time",
+          "description": "Pembaruan kalender langsung dengan dukungan zona waktu"
+        },
+        {
+          "title": "Pengingat Otomatis",
+          "description": "Pengingat SMS dan email 24 jam dan 1 jam sebelum janji temu"
+        },
+        {
+          "title": "Integrasi Pembayaran",
+          "description": "Integrasi Stripe untuk deposit dan pembayaran penuh"
+        },
+        {
+          "title": "Manajemen Staf",
+          "description": "Akses berbasis peran dan penjadwalan untuk beberapa anggota staf"
+        },
+        {
+          "title": "Dasbor Analitik",
+          "description": "Analitik pendapatan dan booking dengan fungsionalitas ekspor"
+        }
+      ],
+      "database": {
+        "schema": "Skema normalisasi dengan tabel terpisah untuk booking, pelanggan, layanan, dan staf",
+        "tables": [
+          "Menyimpan semua catatan booking dengan pelacakan status"
+        ]
+      },
+      "api": {
+        "endpoints": [
+          "Dapatkan slot waktu yang tersedia untuk sebuah layanan",
+          "Buat booking baru",
+          "Perbarui detail atau status booking",
+          "Batalkan sebuah booking"
+        ]
+      },
+      "challenges": [
+        {
+          "title": "Penanganan Zona Waktu",
+          "description": "Pengguna yang booking dari zona waktu yang berbeda menyebabkan konflik penjadwalan.",
+          "solution": "Mengimplementasikan penyimpanan UTC dengan konversi zona waktu sisi klien dan pemilihan zona waktu eksplisit selama booking."
+        },
+        {
+          "title": "Booking Bersamaan",
+          "description": "Kondisi balapan (race condition) ketika beberapa pengguna mencoba memesan slot yang sama.",
+          "solution": "Mengimplementasikan penguncian optimistik dengan kunci terdistribusi Redis untuk operasi booking kritis."
+        }
+      ],
+      "lessonsLearned": [
+        "Penguncian terdistribusi sangat penting untuk sistem booking lalu lintas tinggi",
+        "Komunikasi zona waktu yang jelas mencegah sebagian besar perselisihan penjadwalan",
+        "Notifikasi berbasis antrean lebih skalabel daripada panggilan langsung",
+        "Pencatatan yang komprehensif menghemat waktu berjam-jam selama masalah produksi"
+      ],
+      "futureImprovements": [
+        "Menambahkan optimasi penjadwalan bertenaga AI",
+        "Mengimplementasikan integrasi konsultasi video",
+        "Membangun aplikasi seluler dengan notifikasi push",
+        "Menambahkan dukungan multi-bahasa"
+      ]
+    },
+    "smart-hydroponic": {
+      "shortDescription": "Pertanian hidroponik otomatis berbasis IoT dengan pemantauan real-time, dosis nutrisi otomatis, dan kontrol aplikasi seluler.",
+      "description": "Sistem hidroponik cerdas yang mengotomatiskan budidaya tanaman melalui sensor IoT, manajemen nutrisi otomatis, dan optimasi pertumbuhan berbasis machine learning.",
+      "overview": "Hidroponik Cerdas adalah solusi IoT end-to-end untuk pertanian tanpa tanah otomatis. Ini memantau tingkat pH, EC, suhu, kelembaban, dan cahaya, secara otomatis menyesuaikan larutan nutrisi untuk pertumbuhan tanaman yang optimal.",
+      "problem": "Pertanian hidroponik tradisional membutuhkan pemantauan dan penyesuaian manual yang konstan. Kesalahan kecil pada tingkat nutrisi dapat menghancurkan seluruh tanaman, membuatnya berisiko bagi pemula dan memakan waktu bagi para ahli.",
+      "objectives": [
+        "Mengotomatiskan dosis nutrisi berdasarkan data sensor real-time",
+        "Menyediakan aplikasi seluler untuk pemantauan dan kontrol jarak jauh",
+        "Menggunakan ML untuk memprediksi kondisi pertumbuhan optimal",
+        "Mengurangi penggunaan air sebesar 90% dibandingkan dengan pertanian tradisional",
+        "Memungkinkan operasi yang ramah pemula dengan peringatan otomatis"
+      ],
+      "architecture": {
+        "description": "Arsitektur edge computing dengan kontroler ESP32, komunikasi MQTT, dan backend cloud untuk analisis data.",
+        "components": [
+          { "name": "Node Sensor", "description": "Node berbasis ESP32 yang mengumpulkan data pH, EC, suhu, kelembaban" },
+          { "name": "Broker MQTT", "description": "Broker pesan untuk transmisi data sensor real-time" },
+          { "name": "Backend API", "description": "Pemrosesan data, penyimpanan, dan inferensi ML" },
+          { "name": "Aplikasi Seluler", "description": "Aplikasi lintas platform untuk pemantauan dan kontrol" }
+        ]
+      },
+      "features": [
+        {
+          "title": "Pemantauan Real-time",
+          "description": "Data sensor langsung dengan tren historis"
+        },
+        {
+          "title": "Dosis Nutrisi Otomatis",
+          "description": "Penyesuaian pH dan EC otomatis"
+        },
+        {
+          "title": "Prediksi Pertumbuhan",
+          "description": "Estimasi hasil berbasis ML"
+        },
+        {
+          "title": "Sistem Peringatan",
+          "description": "Notifikasi push untuk kondisi kritis"
+        },
+        {
+          "title": "Kontrol Jarak Jauh",
+          "description": "Kontrol pompa dan lampu dari aplikasi seluler"
+        }
+      ],
+      "challenges": [
+        {
+          "title": "Kalibrasi Sensor",
+          "description": "Sensor pH dan EC bergeser seiring waktu, memengaruhi akurasi.",
+          "solution": "Mengimplementasikan rutin kalibrasi otomatis dan pengingat kalibrasi berkala."
+        },
+        {
+          "title": "Keandalan Jaringan",
+          "description": "Masalah konektivitas WiFi di lingkungan rumah kaca.",
+          "solution": "Menambahkan mode offline dengan penyimpanan lokal dan sinkronisasi ketika koneksi pulih."
+        }
+      ],
+      "lessonsLearned": [
+        "Redundansi sensor sangat penting untuk pengukuran kritis",
+        "Desain offline-first sangat penting untuk aplikasi IoT",
+        "Proses kalibrasi yang ramah pengguna mengurangi beban dukungan",
+        "Desain hardware modular memungkinkan perbaikan dan peningkatan yang lebih mudah"
+      ],
+      "futureImprovements": [
+        "Menambahkan visi komputer untuk pemantauan kesehatan tanaman",
+        "Mengimplementasikan pemeliharaan prediktif untuk peralatan",
+        "Memperluas untuk mendukung beberapa jenis tanaman dengan profil spesifik"
+      ],
+      "iotDetails": {
+        "powerSupply": "Catu daya 12V 5A dengan konverter buck 5V untuk ESP32",
+        "cloudIntegration": "AWS IoT Core untuk komunikasi MQTT yang aman dan penyimpanan data di DynamoDB",
+        "hardware": [
+          { "description": "Mikrokontroler utama" },
+          { "description": "Pengukuran pH analog" },
+          { "description": "Pengukuran konduktivitas listrik" },
+          { "description": "Sensor suhu dan kelembaban" },
+          { "description": "Dosis nutrisi" },
+          { "description": "Kontrol pompa dan lampu" }
+        ],
+        "sensors": [
+          { "purpose": "Mengukur keasaman larutan" },
+          { "purpose": "Mengukur konsentrasi nutrisi" },
+          { "purpose": "Memantau suhu dan kelembaban" },
+          { "purpose": "Mendeteksi kondisi air rendah" }
+        ]
+      }
+    }
+  }
+}
