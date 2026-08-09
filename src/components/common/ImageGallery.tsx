@@ -85,7 +85,7 @@ export function ImageGallery({ images, altPrefix = '' }: ImageGalleryProps) {
               <ChevronRight className="h-8 w-8" />
             </button>
 
-            <div className="max-h-full max-w-5xl" onClick={(e) => e.stopPropagation()}>
+            <div className="max-h-[88vh] max-w-5xl overflow-y-auto" onClick={(e) => e.stopPropagation()}>
               <img
                 src={images[selected].src}
                 alt={images[selected].caption}

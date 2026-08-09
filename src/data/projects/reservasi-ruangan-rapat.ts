@@ -7,9 +7,7 @@ export const reservasiRuanganRapatProject: ProjectMeta = {
   featured: true,
   thumbnail: '/images/projects/reservasi-ruangan-rapat/thumb.svg',
   images: [
-    '/images/projects/reservasi-ruangan-rapat/calendar.svg',
-    '/images/projects/reservasi-ruangan-rapat/booking.svg',
-    '/images/projects/reservasi-ruangan-rapat/management.svg',
+    '/images/projects/NDA-project-privacy.svg'
   ],
   startDate: '2025-02',
   endDate: '2025-07',
@@ -28,13 +26,11 @@ export const reservasiRuanganRapatProject: ProjectMeta = {
   contentKey: 'projects.content.reservasi-ruangan-rapat',
   sections: [
     'objectives',
-    'architecture',
     'features',
-    'database',
-    'api',
+    'architecture',
     'challenges',
+    'result',
     'lessonsLearned',
-    'futureImprovements',
   ],
   architectureTechnologies: [
   ],

@@ -26,7 +26,7 @@ export function ThemeToggle({ className }: { className?: string }) {
             aria-label={t.label}
             aria-pressed={isActive}
             className={cn(
-              'inline-flex h-8 w-8 items-center justify-center rounded-md transition-colors',
+              'inline-flex h-9 w-9 items-center justify-center rounded-md transition-colors',
               isActive
                 ? 'bg-accent-soft text-accent'
                 : 'text-muted hover:bg-card-hover hover:text-foreground'

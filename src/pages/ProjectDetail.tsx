@@ -204,15 +204,16 @@ export function ProjectDetail() {
           </p>
           {content.database.schema && <p>{content.database.schema}</p>}
           {content.database.tables && content.database.tables.length > 0 && (
-            <div className="my-4 space-y-4">
-              {content.database.tables.map((table) => (
-                <div key={table.name} className="overflow-hidden rounded-lg border border-border">
-                  <div className="border-b border-border bg-muted/5 px-4 py-2 font-mono text-sm font-semibold">
-                    {table.name}
-                    <span className="ml-2 font-body text-xs font-normal text-muted">{table.description}</span>
-                  </div>
-                  <table className="w-full text-sm">
-                    <thead>
+                      <div className="my-4 space-y-4">
+                        {content.database.tables.map((table) => (
+                          <div key={table.name} className="overflow-hidden rounded-lg border border-border">
+                            <div className="overflow-x-auto">
+                              <div className="border-b border-border bg-muted/5 px-4 py-2 font-mono text-sm font-semibold">
+                                {table.name}
+                                <span className="ml-2 font-body text-xs font-normal text-muted">{table.description}</span>
+                              </div>
+                              <table className="w-full min-w-[520px] text-sm">
+                                <thead>
                       <tr className="border-b border-border text-left">
                         <th className="px-4 py-2 font-medium text-muted">{t('projects.detail.table.column')}</th>
                         <th className="px-4 py-2 font-medium text-muted">{t('projects.detail.table.type')}</th>
@@ -229,6 +230,7 @@ export function ProjectDetail() {
                       ))}
                     </tbody>
                   </table>
+                </div>
                 </div>
               ))}
             </div>
@@ -262,7 +264,7 @@ export function ProjectDetail() {
                   >
                     {ep.method}
                   </span>
-                  <code className="font-mono text-sm">{ep.path}</code>
+                  <code className="min-w-0 flex-1 overflow-hidden text-ellipsis whitespace-nowrap font-mono text-sm">{ep.path}</code>
                   <span className="ml-auto hidden text-sm text-muted sm:block">{ep.description}</span>
                 </div>
               ))}
@@ -275,7 +277,7 @@ export function ProjectDetail() {
                 href={content.api.documentation}
                 label={t('projects.detail.docs')}
                 displayUrl={formatDisplayUrl(content.api.documentation)}
-                className="text-accent underline underline-offset-4"
+                className="text-accent underline underline-offset-4 break-all"
               >
                 {content.api.documentation}
               </ExternalLinkModal>
@@ -418,8 +420,9 @@ export function ProjectDetail() {
             <>
               <h3>{t('projects.detail.iot.pinMapping')}</h3>
               <div className="my-3 overflow-hidden rounded-lg border border-border">
-                <table className="w-full text-sm">
-                  <thead>
+                <div className="overflow-x-auto">
+                  <table className="w-full min-w-[520px] text-sm">
+                    <thead>
                     <tr className="border-b border-border text-left">
                       <th className="px-4 py-2 font-medium text-muted">{t('projects.detail.table.column')}</th>
                       <th className="px-4 py-2 font-medium text-muted">{t('projects.detail.table.type')}</th>
@@ -435,7 +438,8 @@ export function ProjectDetail() {
                       </tr>
                     ))}
                   </tbody>
-                </table>
+                  </table>
+                </div>
               </div>
             </>
           )}

@@ -96,7 +96,7 @@ export function ExternalLinkModal({
         type="button"
         onClick={open}
         className={cn(
-          'inline-flex items-center gap-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
+          'inline-flex max-w-full items-center gap-2 text-left transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent',
           className
         )}
       >
@@ -119,7 +119,7 @@ export function ExternalLinkModal({
               aria-labelledby="external-link-title"
               tabIndex={-1}
               onClick={(e) => e.stopPropagation()}
-              className="relative w-full max-w-md rounded-2xl border border-border bg-card p-6 shadow-lg outline-none text-center"
+              className="relative max-h-[90vh] w-full max-w-md overflow-y-auto rounded-2xl border border-border bg-card p-6 shadow-lg outline-none text-center"
               initial={{ opacity: 0, scale: 0.95, y: 8 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95, y: 8 }}
@@ -169,7 +169,7 @@ export function ExternalLinkModal({
                 <button
                   type="button"
                   onClick={confirm}
-                  className="inline-flex h-10 items-center justify-center rounded-lg bg-accent px-4 text-sm font-medium text-whiteColor transition-colors hover:bg-accent/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+                  className="inline-flex h-10 items-center justify-center rounded-lg bg-accent px-4 text-sm font-medium text-accent-foreground transition-colors hover:bg-accent/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
                 >
                   {t('common.externalLink.continue')}
                 </button>

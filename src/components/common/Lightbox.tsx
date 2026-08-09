@@ -47,7 +47,7 @@ export function Lightbox({ open, image, onClose }: LightboxProps) {
           >
             <X className="h-6 w-6" />
           </button>
-          <div className="max-h-full max-w-5xl" onClick={(e) => e.stopPropagation()}>
+          <div className="max-h-[88vh] max-w-5xl overflow-y-auto" onClick={(e) => e.stopPropagation()}>
             <img
               src={image.src}
               alt={image.caption ?? 'Image'}

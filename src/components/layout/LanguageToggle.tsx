@@ -21,7 +21,7 @@ export function LanguageToggle({ className }: { className?: string }) {
             aria-label={lang.label}
             aria-pressed={isActive}
             className={cn(
-              'inline-flex h-8 w-8 items-center justify-center rounded-md transition-all duration-200',
+              'inline-flex h-9 w-9 items-center justify-center rounded-md transition-all duration-200',
               isActive
                 ? 'bg-accent-soft ring-2 ring-accent/30'
                 : 'opacity-60 hover:bg-card-hover hover:opacity-100'

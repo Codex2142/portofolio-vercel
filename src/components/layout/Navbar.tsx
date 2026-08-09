@@ -29,7 +29,7 @@ export function Navbar() {
         <Container>
           <nav className="flex items-center justify-between h-16" aria-label="Main navigation">
             <Link to="/" className="flex items-center gap-2" aria-label={t('common.nav.home')}>
-              <span className="flex items-center justify-center w-8 h-8 text-sm font-bold rounded-lg bg-accent text-whiteColor">
+              <span className="flex items-center justify-center w-8 h-8 text-sm font-bold rounded-lg bg-accent text-accent-foreground">
                 {profile.name.split(' ').map((n) => n[0]).join('').slice(0, 3)}
               </span>
               <span className="text-lg font-semibold font-heading">{profile.name.split(' ')[0]}</span>
@@ -59,7 +59,7 @@ export function Navbar() {
               <ThemeToggle />
               <Link
                 to="/pdf"
-                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-accent text-whiteColor hover:bg-accent/90"
+                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-accent text-accent-foreground hover:bg-accent/90"
               >
                 <FileText className="w-4 h-4" />
                 {t('common.nav.resumePdf')}
@@ -67,7 +67,7 @@ export function Navbar() {
             </div>
 
             <button
-              className="p-2 rounded-lg md:hidden"
+              className="flex h-10 w-10 items-center justify-center rounded-lg md:hidden"
               onClick={() => setOpen(!open)}
               aria-label={open ? t('common.aria.closeMenu') : t('common.aria.openMenu')}
               aria-expanded={open}

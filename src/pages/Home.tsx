@@ -98,7 +98,7 @@ export function Home() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={{ once: true, amount: 'some' }}
               transition={{ duration: 0.5 }}
             >
               <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.featuredProjects')}</h2>
@@ -148,7 +148,7 @@ export function Home() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={{ once: true, amount: 'some' }}
               transition={{ duration: 0.5 }}
             >
               <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.experience')}</h2>
@@ -197,7 +197,7 @@ export function Home() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={{ once: true, amount: 'some' }}
               transition={{ duration: 0.5 }}
             >
               <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.publications')}</h2>
@@ -245,7 +245,7 @@ export function Home() {
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.3 }}
+              viewport={{ once: true, amount: 'some' }}
               transition={{ duration: 0.5 }}
             >
               <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.skills')}</h2>

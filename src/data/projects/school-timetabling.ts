@@ -7,6 +7,7 @@ export const schoolTimetablingProject: ProjectMeta = {
   featured: true,
   thumbnail: '/images/projects/school-timetabling/thumb.svg',
   images: [
+    '/images/projects/school-timetabling/thumb.svg',
     '/images/projects/school-timetabling/grid.svg',
     '/images/projects/school-timetabling/conflict.svg',
     '/images/projects/school-timetabling/teacher.svg',
