@@ -1,4 +1,6 @@
 {
+  "title": "Publication",
+  "readArticle": "Read Article",
   "items": {
     "pub-1": {
       "description": "This research proposes a Hybrid Guided Genetic Algorithm and Grey Wolf Optimizer (GA-GWO) with Dual-Vector Encoding to solve the timetabling problem of a school in Indonesia. The proposed approach aims to produce a schedule that satisfies hard constraints more effectively.",

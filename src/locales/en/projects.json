@@ -171,14 +171,6 @@
           {
             "name": "Golang Endpoint",
             "description": "Provides endpoints and manages the system logic."
-          },
-          {
-            "name": "Slot Lock Service",
-            "description": "Uses Redis to prevent double booking"
-          },
-          {
-            "name": "Notification Worker",
-            "description": "Sends email reminders"
           }
         ]
       },

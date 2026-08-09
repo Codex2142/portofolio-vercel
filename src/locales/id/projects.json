@@ -171,14 +171,6 @@
           {
             "name": "Endpoint Golang",
             "description": "Sebagai penyedia endpoint, dan mengatur logika sistem."
-          },
-          {
-            "name": "Layanan Kunci Slot",
-            "description": "Menggunakan Redis untuk mencegah pemesanan ganda"
-          },
-          {
-            "name": "Worker Notifikasi",
-            "description": "Mengirim pengingat email"
           }
         ]
       },
@@ -467,7 +459,7 @@
           "solution": "Membaca seluruh alur kode program dengan teliti dan menyimpan konfigurasi tampilan pada database."
         },
         {
-          "title": "kehadiran Otoritas Yang Lebih Tinggi",
+          "title": "Kehadiran Otoritas Yang Lebih Tinggi",
           "description": "Dalam melakukan reservasi ruangan, terdapat otoritas yang lebih tinggi dalam perusahaan tersebut. sehingga, dapat melakukan reservasi pada jadwal yang sudah di reservasi pengguna lain.",
           "solution": "Memberikan hak akses yang lebih tinggi. sehingga, dapat melakukan reservasi ruangan dan dapat mengubah jadwal reservasi pengguna lainnya melalui resepsionis."
         }
@@ -477,6 +469,7 @@
         "Menerapkan prinsip reusable code dengan membuat komponen dan fungsi yang dapat digunakan kembali sehingga pengembangan lebih konsisten, mudah dipelihara, dan mengurangi duplikasi kode.",
         "Membiasakan penyusunan dokumentasi selama proses pengembangan, termasuk dokumentasi fitur, struktur sistem, dan perubahan implementasi, sehingga memudahkan kolaborasi dan pemeliharaan aplikasi."
       ],
+      "result": "Hasil dari implementasi ini menunjukkan bahwa sistem mampu menangani beberapa permintaan reservasi ruangan rapat. Bahkan, sistem tidak dapat menghasilkan jadwal yang bentrok karena kehadiran validasi pada sisi frontend maupun backend. Namun, pihak resepsionis diwajibkan untuk melakukan refresh pada sistem tersebut secara berkala untuk memastikan bahwa permintaan reservasi yang menunggu untuk diproses.",
       "futureImprovements": [
         "Menghadirkan fitur real-time dengan laravel-reverb"
       ]

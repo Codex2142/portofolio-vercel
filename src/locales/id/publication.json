@@ -1,4 +1,6 @@
 {
+  "title": "Publikasi",
+  "readArticle": "Baca Artikel",
   "items": {
     "pub-1": {
       "description": "Penelitian ini mengusulkan algoritma Hybrid Guided Genetic Algorithm dan Grey Wolf Optimizer (GA-GWO) dengan Dual-Vector Encoding untuk menyelesaikan permasalahan penjadwalan salah satu sekolah di Indonesia. Pendekatan yang diusulkan bertujuan menghasilkan jadwal yang memenuhi hard constraint secara lebih efektif.",
