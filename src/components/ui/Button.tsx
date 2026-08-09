@@ -20,10 +20,10 @@ export function Button({
     'inline-flex items-center justify-center rounded-lg font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50'
 
   const variants = {
-    primary: 'bg-accent text-white hover:bg-accent/90 shadow-sm',
-    secondary: 'bg-gray-100 text-primary hover:bg-gray-200 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700',
-    outline: 'border-2 border-border bg-transparent hover:bg-gray-50 dark:hover:bg-gray-900',
-    ghost: 'hover:bg-gray-100 dark:hover:bg-gray-800',
+    primary: 'bg-accent text-whiteColor hover:bg-accent/90 shadow-sm',
+    secondary: 'border border-border bg-card text-foreground hover:bg-card-hover',
+    outline: 'border-2 border-border bg-accent text-whiteColor hover:bg-card-hover',
+    ghost: 'text-foreground hover:bg-card-hover',
   }
 
   const sizes = {

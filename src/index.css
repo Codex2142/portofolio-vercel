@@ -3,13 +3,61 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --background: 248 250 252;   /* #F8FAFC */
+    --foreground: 15 23 42;      /* #0F172A */
+    --card: 255 255 255;         /* #FFFFFF */
+    --card-hover: 241 245 249;   /* #F1F5F9 */
+    --border: 226 232 240;       /* #E2E8F0 */
+    --primary: 15 23 42;         /* #0F172A */
+    --primary-foreground: 255 255 255; /* #FFFFFF */
+    --secondary: 71 85 105;      /* #475569 */
+    --secondary-foreground: 15 23 42;  /* #0F172A */
+    --muted: 100 116 139;        /* #64748B */
+    --muted-foreground: 100 116 139;   /* #64748B */
+    --accent: 37 99 235;         /* #2563EB */
+    --accent-foreground: 255 255 255;  /* #FFFFFF */
+    --accent-soft: 239 246 255;  /* #EFF6FF */
+    --destructive: 220 38 38;    /* #DC2626 */
+    --destructive-foreground: 255 255 255;
+    --success: 22 163 74;        /* #16A34A */
+    --success-foreground: 255 255 255;
+    --warning: 217 119 6;        /* #D97706 */
+    --warning-foreground: 255 255 255;
+    --white-color: 248 250 252;      /* #F8FAFC */
+  }
+
+  .dark {
+    --background: 11 17 32;      /* #0B1120 */
+    --foreground: 248 250 252;   /* #F8FAFC */
+    --card: 17 24 39;            /* #111827 */
+    --card-hover: 23 32 51;      /* #172033 */
+    --border: 38 50 68;          /* #263244 */
+    --primary: 248 250 252;      /* #F8FAFC */
+    --primary-foreground: 11 17 32;  /* #0B1120 */
+    --secondary: 148 163 184;    /* #94A3B8 */
+    --secondary-foreground: 248 250 252; /* #F8FAFC */
+    --muted: 100 116 139;        /* #64748B */
+    --muted-foreground: 148 163 184;   /* #94A3B8 */
+    --accent: 37 99 235;         /* #2563EB */
+    --accent-foreground: 11 17 32;     /* #0B1120 */
+    --accent-soft: 23 37 84;     /* #172554 */
+    --destructive: 248 113 113;  /* #F87171 */
+    --destructive-foreground: 11 17 32;
+    --success: 74 222 128;       /* #4ADE80 */
+    --success-foreground: 11 17 32;
+    --warning: 251 191 36;       /* #FBBF24 */
+    --warning-foreground: 11 17 32;
+    --white-color: 248 250 252;      /* #F8FAFC */
+  }
+
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
   }
 
   body {
-    @apply font-body bg-background text-primary antialiased dark:bg-dark dark:text-gray-100;
+    @apply font-body bg-background text-foreground antialiased;
   }
 
   h1,
@@ -38,15 +86,15 @@
   }
 
   .prose-doc {
-    @apply space-y-4 text-gray-700 dark:text-gray-300;
+    @apply space-y-4 text-secondary;
   }
 
   .prose-doc h2 {
-    @apply mb-4 mt-8 text-xl font-semibold text-primary first:mt-0 dark:text-gray-100;
+    @apply mb-4 mt-8 text-xl font-semibold text-foreground first:mt-0;
   }
 
   .prose-doc h3 {
-    @apply mb-3 mt-6 text-lg font-semibold text-primary dark:text-gray-100;
+    @apply mb-3 mt-6 text-lg font-semibold text-foreground;
   }
 
   .prose-doc p {
@@ -67,7 +115,7 @@
   }
 
   .prose-doc strong {
-    @apply font-semibold text-primary dark:text-gray-100;
+    @apply font-semibold text-foreground;
   }
 
   .prose-doc blockquote {
@@ -86,9 +134,9 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply rounded-full border-2 border-solid border-transparent bg-gray-300 bg-clip-padding dark:bg-gray-700;
+  @apply rounded-full border-2 border-solid border-transparent bg-muted bg-clip-padding;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  @apply bg-gray-400 dark:bg-gray-600;
+  @apply bg-muted/70;
 }

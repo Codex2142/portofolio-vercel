@@ -20,6 +20,7 @@ export interface SocialLinks {
   linkedin?: string
   twitter?: string
   website?: string
+  phone?: string
 }
 
 export interface Experience {
@@ -61,6 +62,8 @@ export interface Publication {
   title: string
   platform: string
   date: string
+  doi: string
+  status: string
   url?: string
   description: string
   tags: string[]
@@ -87,6 +90,7 @@ export interface Project {
   links: ProjectLinks
   content: ProjectContent
   codeSnippet?: CodeSnippet
+  sections: ProjectSection[]
 }
 
 export type ProjectStatus = 'completed' | 'in-progress' | 'archived'
@@ -98,10 +102,12 @@ export type ProjectSection =
   | 'database'
   | 'api'
   | 'performance'
+  | 'codeSnippet'
   | 'challenges'
   | 'lessonsLearned'
   | 'futureImprovements'
   | 'iotDetails'
+  | 'result'
 
 export interface CodeSnippet {
   code: string
@@ -126,6 +132,7 @@ export interface ProjectMeta {
   architectureDiagram?: string
   architectureTechnologies?: string[][]
   featureStatuses: FeatureStatus[]
+  codeSnippet?: CodeSnippet
   database?: {
     type: string
     tables?: DatabaseTable[]
@@ -141,7 +148,6 @@ export interface ProjectMeta {
     sensors?: Sensor[]
     pinMapping?: PinMapping[]
   }
-  codeSnippet?: CodeSnippet
 }
 
 export type ProjectCategory =
@@ -187,6 +193,7 @@ export interface ProjectContent {
   challenges: Challenge[]
   lessonsLearned: string[]
   futureImprovements: string[]
+  result?: string
   iotDetails?: IoTDetails
 }
 

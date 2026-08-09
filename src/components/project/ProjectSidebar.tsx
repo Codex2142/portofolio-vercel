@@ -48,8 +48,8 @@ export function ProjectSidebar({ sections, onSectionClick }: ProjectSidebarProps
           className={cn(
             'block rounded-lg px-3 py-1.5 text-sm transition-colors',
             active === section.id
-              ? 'bg-accent/10 font-medium text-accent'
-              : 'text-gray-600 hover:bg-gray-100 hover:text-primary dark:text-gray-400 dark:hover:bg-gray-900 dark:hover:text-gray-100'
+              ? 'bg-accent-soft font-medium text-accent'
+              : 'text-secondary hover:bg-card-hover hover:text-foreground'
           )}
           aria-current={active === section.id ? 'true' : undefined}
         >

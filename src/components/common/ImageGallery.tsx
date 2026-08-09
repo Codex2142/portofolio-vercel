@@ -35,7 +35,7 @@ export function ImageGallery({ images, altPrefix = '' }: ImageGalleryProps) {
           <button
             key={img.src + i}
             onClick={() => setSelected(i)}
-            className="group relative aspect-video overflow-hidden rounded-lg border border-border dark:border-gray-800"
+            className="group relative aspect-video overflow-hidden rounded-lg border border-border"
             aria-label={`Open image: ${img.caption}`}
           >
             <img

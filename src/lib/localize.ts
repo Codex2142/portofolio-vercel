@@ -124,6 +124,10 @@ export function buildProject(meta: ProjectMeta, api: I18nApi): Project {
     content.performance = meta.performance
   }
 
+  if (hasSection('result')) {
+    content.result = api.t(`${prefix}.result`)
+  }
+
   if (hasSection('iotDetails') && meta.iotDetails) {
     const iotDetails: IoTDetails = {
       hardware:
@@ -162,6 +166,14 @@ export function buildProject(meta: ProjectMeta, api: I18nApi): Project {
     technologies: meta.technologies,
     links: meta.links,
     content,
-    codeSnippet: meta.codeSnippet,
+    sections: meta.sections,
+    codeSnippet: meta.codeSnippet
+      ? {
+          ...meta.codeSnippet,
+          caption: api.has(`${prefix}.codeCaption`)
+            ? api.t(`${prefix}.codeCaption`)
+            : meta.codeSnippet.caption,
+        }
+      : undefined,
   }
 }

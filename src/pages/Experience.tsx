@@ -20,7 +20,7 @@ export function Experience() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <h1 className="mb-8 text-center text-4xl font-bold">{t('experience.title')}</h1>
+            <h1 className="mb-8 text-4xl font-bold text-center">{t('experience.title')}</h1>
 
             <div className="space-y-8">
               {experiences.map((exp, index) => (
@@ -41,15 +41,15 @@ export function Experience() {
                           {exp.startDate} - {exp.current ? t('home.present') : exp.endDate}
                         </Badge>
                       </div>
-                      <p className="text-sm text-gray-500 dark:text-gray-400">{exp.location}</p>
+                      <p className="text-sm text-muted ">{exp.location}</p>
                     </CardHeader>
                     <CardContent>
-                      <p className="mb-4 text-gray-700 dark:text-gray-300">{exp.description}</p>
+                      <p className="mb-4 text-justify text-secondary ">{exp.description}</p>
 
                       {exp.achievements.length > 0 && (
                         <div className="mb-4">
                           <h4 className="mb-2 font-semibold">{t('experience.achievements')}</h4>
-                          <ul className="list-disc space-y-1 pl-5 text-gray-700 dark:text-gray-300">
+                          <ul className="pl-5 space-y-1 text-secondary list-disc ">
                             {exp.achievements.map((achievement, i) => (
                               <li key={i}>{achievement}</li>
                             ))}

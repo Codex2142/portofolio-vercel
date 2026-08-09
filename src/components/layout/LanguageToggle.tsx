@@ -7,7 +7,7 @@ export function LanguageToggle({ className }: { className?: string }) {
 
   return (
     <div
-      className={cn('relative inline-flex items-center gap-1 rounded-lg border border-border bg-background p-1 dark:border-gray-800 dark:bg-gray-900', className)}
+      className={cn('relative inline-flex items-center gap-1 rounded-lg border border-border bg-card p-1', className)}
       role="group"
       aria-label="Language selector"
     >
@@ -23,8 +23,8 @@ export function LanguageToggle({ className }: { className?: string }) {
             className={cn(
               'inline-flex h-8 w-8 items-center justify-center rounded-md transition-all duration-200',
               isActive
-                ? 'bg-accent/10 ring-2 ring-accent/30'
-                : 'opacity-60 hover:bg-gray-100 hover:opacity-100 dark:hover:bg-gray-800'
+                ? 'bg-accent-soft ring-2 ring-accent/30'
+                : 'opacity-60 hover:bg-card-hover hover:opacity-100'
             )}
           >
             <img src={lang.flag} alt={lang.label} className="h-5 w-5 rounded-sm object-cover" />

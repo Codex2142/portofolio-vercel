@@ -19,9 +19,9 @@ export function NotFound() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <h1 className="mb-4 text-9xl font-bold text-gray-200 dark:text-gray-800">404</h1>
+            <h1 className="mb-4 text-9xl font-bold text-muted">404</h1>
             <h2 className="mb-4 text-3xl font-bold">{t('common.notFound.title')}</h2>
-            <p className="mx-auto mb-8 max-w-md text-gray-600 dark:text-gray-400">
+            <p className="mx-auto mb-8 max-w-md text-secondary ">
               {t('common.notFound.desc')}
             </p>
             <div className="flex flex-wrap justify-center gap-4">

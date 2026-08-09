@@ -25,7 +25,7 @@ export function SectionHeader({ title, description, className }: SectionHeaderPr
   return (
     <div className={cn('mb-12 text-center', className)}>
       <h2 className="mb-4 text-3xl font-bold md:text-4xl">{title}</h2>
-      {description && <p className="mx-auto max-w-2xl text-gray-600 dark:text-gray-400">{description}</p>}
+      {description && <p className="mx-auto max-w-2xl text-secondary">{description}</p>}
     </div>
   )
 }

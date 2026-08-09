@@ -1,4 +1,4 @@
-import { Menu, X, Github, FileText } from 'lucide-react'
+import { Menu, X, FileText } from 'lucide-react'
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { Container } from '@/components/ui/Container'
@@ -25,102 +25,91 @@ export function Navbar() {
   return (
     <>
       <ScrollProgress />
-      <header className="sticky top-0 z-50 w-full border-b border-border bg-background/80 backdrop-blur-lg dark:border-gray-800 dark:bg-dark/80">
-      <Container>
-        <nav className="flex h-16 items-center justify-between" aria-label="Main navigation">
-          <Link to="/" className="flex items-center gap-2" aria-label={t('common.nav.home')}>
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent font-bold text-white">
-              {profile.name.split(' ').map((n) => n[0]).join('').slice(0, 2)}
-            </span>
-            <span className="font-heading text-lg font-semibold">{profile.name.split(' ')[0]}</span>
-          </Link>
-
-          <div className="hidden items-center gap-1 md:flex">
-            {navItems.map((item) => (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                className={({ isActive }) =>
-                  cn(
-                    'rounded-lg px-3 py-2 text-sm font-medium transition-colors',
-                    isActive
-                      ? 'text-accent'
-                      : 'text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-gray-100'
-                  )
-                }
-              >
-                {item.label}
-              </NavLink>
-            ))}
-          </div>
-
-          <div className="hidden items-center gap-2 md:flex">
-            {profile.social.github && (
-              <a
-                href={profile.social.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg p-2 text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-gray-100"
-                aria-label={t('common.aria.github')}
-              >
-                <Github className="h-5 w-5" />
-              </a>
-            )}
-            <LanguageToggle />
-            <ThemeToggle />
-            <Link
-              to="/pdf"
-              className="inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2 text-sm font-medium text-white hover:bg-accent/90"
-            >
-              <FileText className="h-4 w-4" />
-                  {t('common.nav.resumePdf')}
+      <header className="sticky top-0 z-50 w-full border-b border-border bg-background/80 backdrop-blur-lg">
+        <Container>
+          <nav className="flex items-center justify-between h-16" aria-label="Main navigation">
+            <Link to="/" className="flex items-center gap-2" aria-label={t('common.nav.home')}>
+              <span className="flex items-center justify-center w-8 h-8 text-sm font-bold rounded-lg bg-accent text-whiteColor">
+                {profile.name.split(' ').map((n) => n[0]).join('').slice(0, 3)}
+              </span>
+              <span className="text-lg font-semibold font-heading">{profile.name.split(' ')[0]}</span>
             </Link>
-          </div>
 
-          <button
-            className="rounded-lg p-2 md:hidden"
-            onClick={() => setOpen(!open)}
-            aria-label={open ? t('common.aria.closeMenu') : t('common.aria.openMenu')}
-            aria-expanded={open}
-          >
-            {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
-        </nav>
-
-        {open && (
-          <div className="border-t border-border py-4 md:hidden dark:border-gray-800">
-            <div className="flex flex-col gap-1">
+            <div className="items-center hidden gap-1 md:flex">
               {navItems.map((item) => (
                 <NavLink
                   key={item.to}
                   to={item.to}
-                  onClick={() => setOpen(false)}
                   className={({ isActive }) =>
                     cn(
-                      'rounded-lg px-3 py-2 text-sm font-medium',
-                      isActive ? 'text-accent' : 'text-gray-600 dark:text-gray-300'
+                      'rounded-lg px-3 py-2 text-sm font-medium transition-colors',
+                      isActive
+                        ? 'bg-accent-soft text-accent'
+                        : 'text-muted hover:text-foreground'
                     )
                   }
                 >
                   {item.label}
                 </NavLink>
               ))}
-              <div className="mt-2 flex items-center gap-2 border-t border-border pt-3 dark:border-gray-800">
-                <LanguageToggle />
-                <ThemeToggle />
-                <Link
-                  to="/pdf"
-                  className="inline-flex flex-1 items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2 text-sm font-medium text-white"
-                >
-                  <FileText className="h-4 w-4" />
-              {t('common.nav.resumePdf')}
-                </Link>
+            </div>
+
+            <div className="items-center hidden gap-2 md:flex">
+              <LanguageToggle />
+              <ThemeToggle />
+              <Link
+                to="/pdf"
+                className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-accent text-whiteColor hover:bg-accent/90"
+              >
+                <FileText className="w-4 h-4" />
+                {t('common.nav.resumePdf')}
+              </Link>
+            </div>
+
+            <button
+              className="p-2 rounded-lg md:hidden"
+              onClick={() => setOpen(!open)}
+              aria-label={open ? t('common.aria.closeMenu') : t('common.aria.openMenu')}
+              aria-expanded={open}
+            >
+              {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </nav>
+
+          {open && (
+            <div className="py-4 border-t border-border md:hidden">
+              <div className="flex flex-col gap-1">
+                {navItems.map((item) => (
+                  <NavLink
+                    key={item.to}
+                    to={item.to}
+                    onClick={() => setOpen(false)}
+                    className={({ isActive }) =>
+                      cn(
+                        'rounded-lg px-3 py-2 text-sm font-medium',
+                        isActive ? 'bg-accent-soft text-accent' : 'text-muted'
+                      )
+                    }
+                  >
+                    {item.label}
+                  </NavLink>
+                ))}
+                <div className="flex items-center gap-2 pt-3 mt-2 border-t border-border">
+                  <LanguageToggle />
+                  <ThemeToggle />
+                  <Link
+                    to="/pdf"
+                    className="inline-flex items-center justify-center flex-1 gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-accent text-foreground"
+                  >
+                    <FileText className="w-4 h-4" />
+                    {t('common.nav.resumePdf')}
+                  </Link>
+                </div>
               </div>
             </div>
-          </div>
-        )}
-      </Container>
-    </header>
+          )}
+        </Container>
+      </header>
     </>
   )
 }

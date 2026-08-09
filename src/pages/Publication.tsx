@@ -4,6 +4,8 @@ import { Section } from '@/components/ui/Section'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
+import { ExternalLinkModal } from '@/components/ui/ExternalLinkModal'
+import { formatDisplayUrl } from '@/lib/urls'
 import { SEO } from '@/components/common/SEO'
 import { useLanguage } from '@/hooks/useLanguage'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
@@ -21,7 +23,7 @@ export function Publication() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            <h1 className="mb-8 text-center text-4xl font-bold">{t('publication.title')}</h1>
+            <h1 className="mb-8 text-4xl font-bold text-center">{t('publication.title')}</h1>
 
             <div className="space-y-6">
               {publications.map((pub, index) => (
@@ -40,17 +42,21 @@ export function Publication() {
                       <p className="text-accent">{pub.platform}</p>
                     </CardHeader>
                     <CardContent>
-                      <p className="mb-4 text-gray-700 dark:text-gray-300">{pub.description}</p>
-                      <div className="mb-4 flex flex-wrap gap-2">
+                      <p className="mb-4 text-justify text-secondary ">{pub.description}</p>
+                      <div className="flex flex-wrap gap-2 mb-4">
                         {pub.tags.map((tag) => (
                           <Badge key={tag} variant="default">{tag}</Badge>
                         ))}
                       </div>
                       {pub.url && (
                         <Button variant="outline" asChild>
-                          <a href={pub.url} target="_blank" rel="noopener noreferrer">
+                          <ExternalLinkModal
+                            href={pub.url}
+                            label={pub.title}
+                            displayUrl={formatDisplayUrl(pub.url)}
+                          >
                             {t('publication.readArticle')}
-                          </a>
+                          </ExternalLinkModal>
                         </Button>
                       )}
                     </CardContent>

@@ -69,7 +69,7 @@ export function Pdf() {
           >
             <FileText className="mx-auto mb-6 h-16 w-16 text-accent" />
             <h1 className="mb-4 text-4xl font-bold">{t('pdf.title')}</h1>
-            <p className="mb-8 text-lg text-gray-600 dark:text-gray-400">
+            <p className="mb-8 text-lg text-secondary ">
               {t('pdf.description')}
             </p>
 
@@ -80,9 +80,9 @@ export function Pdf() {
               </Button>
             </div>
 
-            <div className="rounded-lg border border-border bg-gray-50 p-6 text-left dark:border-gray-800 dark:bg-gray-900">
+            <div className="rounded-lg border border-border bg-muted/5 p-6 text-left  ">
               <h2 className="mb-4 text-xl font-semibold">{t('resume.contents')}</h2>
-              <ul className="space-y-2 text-gray-700 dark:text-gray-300">
+              <ul className="space-y-2 text-secondary ">
                 {tArr('resume.items').map((item) => (
                   <li key={item}>✓ {item}</li>
                 ))}

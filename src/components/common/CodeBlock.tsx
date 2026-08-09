@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Copy, Check } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { useLanguage } from '@/hooks/useLanguage'
 
 interface CodeBlockProps {
   code: string
@@ -11,6 +12,7 @@ interface CodeBlockProps {
 export function CodeBlock({ code, language = 'typescript', caption }: CodeBlockProps) {
   const [html, setHtml] = useState<string>('')
   const [copied, setCopied] = useState(false)
+  const { t } = useLanguage()
 
   useEffect(() => {
     let cancelled = false
@@ -48,10 +50,10 @@ export function CodeBlock({ code, language = 'typescript', caption }: CodeBlockP
         <button
           onClick={copy}
           className="inline-flex items-center gap-1.5 rounded px-2 py-1 text-gray-400 transition-colors hover:bg-white/10 hover:text-white"
-          aria-label="Copy code"
+          aria-label={t('common.code.copyCode')}
         >
           {copied ? <Check className="h-3.5 w-3.5 text-green-400" /> : <Copy className="h-3.5 w-3.5" />}
-          {copied ? 'Copied' : 'Copy'}
+          {copied ? t('common.code.copied') : t('common.code.copy')}
         </button>
       </figcaption>
       <div

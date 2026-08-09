@@ -14,7 +14,7 @@ export function ThemeToggle({ className }: { className?: string }) {
   const { theme, setTheme } = useTheme()
 
   return (
-    <div className={cn('relative inline-flex items-center gap-1 rounded-lg border border-border bg-background p-1 dark:border-gray-800 dark:bg-gray-900', className)} role="group" aria-label="Theme selector">
+    <div className={cn('relative inline-flex items-center gap-1 rounded-lg border border-border bg-card p-1', className)} role="group" aria-label="Theme selector">
       {themes.map((t) => {
         const Icon = t.icon
         const isActive = theme === t.value
@@ -28,8 +28,8 @@ export function ThemeToggle({ className }: { className?: string }) {
             className={cn(
               'inline-flex h-8 w-8 items-center justify-center rounded-md transition-colors',
               isActive
-                ? 'bg-accent/10 text-accent'
-                : 'text-gray-500 hover:bg-gray-100 dark:text-gray-400 dark:hover:bg-gray-800'
+                ? 'bg-accent-soft text-accent'
+                : 'text-muted hover:bg-card-hover hover:text-foreground'
             )}
           >
             <Icon className="h-4 w-4" />

@@ -1,20 +1,30 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { SEO } from '@/components/common/SEO'
+import { ExternalLinkModal } from '@/components/ui/ExternalLinkModal'
+import { formatDisplayUrl } from '@/lib/urls'
 import { Github, Linkedin, FileText } from 'lucide-react'
 import { Container } from '@/components/ui/Container'
 import { Button } from '@/components/ui/Button'
 import { Section } from '@/components/ui/Section'
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card'
+import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/Card'
 import { Badge } from '@/components/ui/Badge'
 import { useLanguage } from '@/hooks/useLanguage'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
+import type { ProjectStatus } from '@/types'
 
 export function Home() {
   const { t } = useLanguage()
   const { profile, experiences, skills, publications, projects } = useLocalizedData()
   const featuredProjects = projects.filter((p) => p.featured)
   const levelKey = (level: string) => `common.skillLevel.${level}`
+
+  const statusLabel = (status: ProjectStatus) =>
+    status === 'completed'
+      ? t('common.status.completed')
+      : status === 'in-progress'
+        ? t('common.status.inProgress')
+        : t('common.status.archived')
 
   return (
     <>
@@ -34,7 +44,7 @@ export function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="mb-8 text-xl text-gray-600 dark:text-gray-400 md:text-2xl"
+            className="mb-8 text-xl text-secondary  md:text-2xl"
           >
             {profile.title.join(' • ')}
           </motion.div>
@@ -42,7 +52,7 @@ export function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="mx-auto mb-10 max-w-3xl text-lg leading-relaxed text-gray-700 dark:text-gray-300"
+            className="max-w-3xl mx-auto mb-10 text-lg leading-relaxed text-justify text-secondary "
           >
             {profile.bio}
           </motion.p>
@@ -57,24 +67,24 @@ export function Home() {
             </Button>
             <Button variant="secondary" size="lg" asChild>
               <Link to="/pdf">
-                <FileText className="mr-2 h-5 w-5" />
+                <FileText className="w-5 h-5 mr-2" />
                 {t('common.buttons.downloadPortfolio')}
               </Link>
             </Button>
             {profile.social.github && (
               <Button variant="ghost" size="lg" asChild>
-                <a href={profile.social.github} target="_blank" rel="noopener noreferrer">
+                <ExternalLinkModal href={profile.social.github} label="GitHub" displayUrl={formatDisplayUrl(profile.social.github)}>
                   <Github className="mr-2 h-5 w-5" />
                   GitHub
-                </a>
+                </ExternalLinkModal>
               </Button>
             )}
             {profile.social.linkedin && (
               <Button variant="ghost" size="lg" asChild>
-                <a href={profile.social.linkedin} target="_blank" rel="noopener noreferrer">
+                <ExternalLinkModal href={profile.social.linkedin} label="LinkedIn" displayUrl={formatDisplayUrl(profile.social.linkedin)}>
                   <Linkedin className="mr-2 h-5 w-5" />
                   LinkedIn
-                </a>
+                </ExternalLinkModal>
               </Button>
             )}
           </motion.div>
@@ -83,7 +93,7 @@ export function Home() {
 
       {/* Featured Projects Section */}
       {featuredProjects.length > 0 && (
-        <Section id="projects" className="bg-gray-50 dark:bg-gray-900">
+        <Section id="projects" className="bg-muted/5 ">
           <Container>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -91,31 +101,38 @@ export function Home() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5 }}
             >
-              <h2 className="mb-12 text-center text-3xl font-bold md:text-4xl">{t('home.featuredProjects')}</h2>
+              <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.featuredProjects')}</h2>
               <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                 {featuredProjects.map((project) => (
-                  <Card key={project.slug} hover>
+                  <Card key={project.slug} hover className="flex flex-col h-full">
                     <CardHeader>
                       <img
                         src={project.thumbnail || 'https://via.placeholder.com/400x250'}
                         alt={project.title}
-                        className="mb-4 h-48 w-full rounded-md object-cover"
+                        className="object-cover w-full h-48 mb-4 rounded-md"
                       />
-                      <CardTitle>{project.title}</CardTitle>
+                      <div className="flex items-start justify-between gap-2">
+                        <CardTitle className="text-xl">{project.title}</CardTitle>
+                        <Badge variant={project.status === 'completed' ? 'success' : 'warning'}>
+                          {statusLabel(project.status)}
+                        </Badge>
+                      </div>
                     </CardHeader>
-                    <CardContent>
-                      <p className="mb-4 text-gray-600 dark:text-gray-400">{project.shortDescription}</p>
-                      <div className="mb-4 flex flex-wrap gap-2">
+                    <CardContent className="flex-1">
+                      <p className="mb-4 text-justify text-secondary ">{project.shortDescription}</p>
+                      <div className="flex flex-wrap gap-2 mb-4">
                         {project.technologies.map((tech) => (
                           <Badge key={tech.name} variant="primary">
                             {tech.name}
                           </Badge>
                         ))}
                       </div>
-                      <Button asChild>
+                    </CardContent>
+                    <CardFooter>
+                      <Button asChild className="w-full mt-4">
                         <Link to={`/project/${project.slug}`}>{t('common.buttons.readCaseStudy')}</Link>
                       </Button>
-                    </CardContent>
+                    </CardFooter>
                   </Card>
                 ))}
               </div>
@@ -134,22 +151,22 @@ export function Home() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5 }}
             >
-              <h2 className="mb-12 text-center text-3xl font-bold md:text-4xl">{t('home.experience')}</h2>
+              <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.experience')}</h2>
               <div className="space-y-8">
                 {experiences.map((exp) => (
                   <Card key={exp.id}>
                     <CardHeader>
                       <div className="flex items-center justify-between">
                         <CardTitle>{exp.position} at {exp.company}</CardTitle>
-                        <span className="text-sm text-gray-500 dark:text-gray-400">
+                        <span className="text-sm text-muted ">
                           {exp.startDate} - {exp.current ? t('home.present') : exp.endDate}
                         </span>
                       </div>
                     </CardHeader>
                     <CardContent>
-                      <p className="mb-4 text-gray-700 dark:text-gray-300">{exp.description}</p>
+                      <p className="mb-4 text-secondary ">{exp.description}</p>
                       {exp.achievements.length > 0 && (
-                        <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700 dark:text-gray-300">
+                        <ul className="pl-5 mb-4 space-y-2 text-secondary list-disc ">
                           {exp.achievements.map((achievement, i) => (
                             <li key={i}>{achievement}</li>
                           ))}
@@ -175,7 +192,7 @@ export function Home() {
 
       {/* Publications Section */}
       {publications.length > 0 && (
-        <Section id="publications" className="bg-gray-50 dark:bg-gray-900">
+        <Section id="publications" className="bg-muted/5 ">
           <Container>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -183,21 +200,21 @@ export function Home() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5 }}
             >
-              <h2 className="mb-12 text-center text-3xl font-bold md:text-4xl">{t('home.publications')}</h2>
+              <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.publications')}</h2>
               <div className="space-y-8">
                 {publications.map((pub) => (
                   <Card key={pub.id} hover>
                     <CardHeader>
                       <div className="flex items-center justify-between">
                         <CardTitle>{pub.title}</CardTitle>
-                        <span className="text-sm text-gray-500 dark:text-gray-400">{pub.date}</span>
+                        <span className="text-sm text-muted ">{pub.date}</span>
                       </div>
                       <p className="text-accent">{pub.platform}</p>
                     </CardHeader>
                     <CardContent>
-                      <p className="mb-4 text-gray-700 dark:text-gray-300">{pub.description}</p>
+                      <p className="mb-4 text-secondary ">{pub.description}</p>
                       {pub.tags.length > 0 && (
-                        <div className="mb-4 flex flex-wrap gap-2">
+                        <div className="flex flex-wrap gap-2 mb-4">
                           {pub.tags.map((tag) => (
                             <Badge key={tag} variant="default">
                               {tag}
@@ -231,7 +248,7 @@ export function Home() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.5 }}
             >
-              <h2 className="mb-12 text-center text-3xl font-bold md:text-4xl">{t('home.skills')}</h2>
+              <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.skills')}</h2>
               <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
                 {skills.map((skillCategory) => (
                   <Card key={skillCategory.category}>

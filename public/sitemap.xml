@@ -13,11 +13,23 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://akbarsadat.vercel.app/project/booking-system</loc>
+    <loc>https://akbarsadat.vercel.app/project/manajemen-air-minum-website</loc>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://akbarsadat.vercel.app/project/smart-hydroponic</loc>
+    <loc>https://akbarsadat.vercel.app/project/meeting-dosen-website</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akbarsadat.vercel.app/project/reservasi-ruangan-rapat</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akbarsadat.vercel.app/project/school-timetabling</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://akbarsadat.vercel.app/project/telkomsel-website</loc>
     <priority>0.8</priority>
   </url>
   <url>

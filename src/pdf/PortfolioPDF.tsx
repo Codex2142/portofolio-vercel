@@ -131,6 +131,7 @@ export function PortfolioPDF({ profile, experiences, skills, projects, labels }:
           <Text style={styles.name}>{profile.name}</Text>
           <Text style={styles.title}>{profile.title.join(' • ')}</Text>
           <Text style={styles.contact}>
+            {profile.phone} |
             {profile.email} | {profile.location}
             {profile.social.github ? ` | ${profile.social.github}` : ''}
           </Text>

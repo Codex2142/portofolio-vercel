@@ -4,6 +4,8 @@ import { Section } from '@/components/ui/Section'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
+import { ExternalLinkModal } from '@/components/ui/ExternalLinkModal'
+import { formatDisplayUrl } from '@/lib/urls'
 import { SEO } from '@/components/common/SEO'
 import { certificates } from '@/data/certificates'
 import { useLanguage } from '@/hooks/useLanguage'
@@ -40,7 +42,7 @@ export function Certifications() {
                   </CardHeader>
                   <CardContent>
                     {cert.credentialId && (
-                      <p className="mb-2 text-sm text-gray-600 dark:text-gray-400">
+                      <p className="mb-2 text-sm text-secondary ">
                         <strong>{t('certification.credentialId')}:</strong> {cert.credentialId}
                       </p>
                     )}
@@ -51,9 +53,13 @@ export function Certifications() {
                     </div>
                     {cert.credentialUrl && (
                       <Button variant="outline" asChild>
-                        <a href={cert.credentialUrl} target="_blank" rel="noopener noreferrer">
+                        <ExternalLinkModal
+                          href={cert.credentialUrl}
+                          label={cert.name}
+                          displayUrl={formatDisplayUrl(cert.credentialUrl)}
+                        >
                           {t('certification.verify')}
-                        </a>
+                        </ExternalLinkModal>
                       </Button>
                     )}
                   </CardContent>
