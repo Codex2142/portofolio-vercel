@@ -1,16 +1,16 @@
 {
   "list": {
     "title": "Projects",
-    "description": "A collection of engineering projects showcasing backend development, IoT systems, and AI solutions."
+    "description": "A collection of engineering projects showcasing backend development and Artificial Intelligence development."
   },
   "detail": {
     "backToProjects": "Back to Projects",
     "notFound": "Project Not Found",
-    "notFoundDesc": "The project you're looking for doesn't exist.",
+    "notFoundDesc": "The project you are looking for does not exist.",
     "liveDemo": "Live Demo",
     "onThisPage": "On this page",
     "type": "Type",
-    "docs": "Docs",
+    "docs": "Documentation",
     "challenge": "Challenge",
     "solution": "Solution",
     "sections": {
@@ -26,6 +26,7 @@
       "lessons": "Lessons Learned",
       "iot": "Hardware & IoT",
       "future": "Future Improvements",
+      "result": "Result",
       "gallery": "Gallery",
       "code": "Implementation"
     },
@@ -48,196 +49,437 @@
     }
   },
   "content": {
-    "booking-system": {
-      "shortDescription": "Enterprise-grade booking platform with real-time availability, automated scheduling, and payment integration.",
-      "description": "A comprehensive booking system designed for service-based businesses. Features real-time availability updates, automated appointment reminders, multi-location support, and seamless payment processing.",
-      "overview": "The Smart Booking System is a full-stack application built to handle high-volume appointment scheduling for service businesses. It processes over 10,000 bookings monthly with 99.9% uptime.",
-      "problem": "Service businesses struggled with double-bookings, missed appointments, and inefficient scheduling processes. Existing solutions were either too expensive or lacked necessary customization options.",
+    "manajemen-air-minum-website": {
+      "shortDescription": "Web application to manage drinking water sales, customer orders, delivery tracking, and stock management.",
+      "description": "A complete management platform for a drinking water business, covering order intake, delivery scheduling, and inventory control.",
+      "overview": "Manajemen Air Minum Website is a full-stack Laravel application that digitizes the operations of a drinking water distributor. The application handles orders, deliveries, and stock through a simple dashboard.",
+      "problem": "One of the SMEs used manual book-based records, which are prone to loss if not stored properly. The partner also noted that, over time, product prices change as well.",
       "objectives": [
-        "Reduce booking conflicts by 95%",
-        "Automate appointment reminders via SMS and email",
-        "Support multi-location and multi-staff management",
-        "Integrate with popular payment gateways",
-        "Provide real-time availability updates"
+        "Digitalize management",
+        "Maintain accurate records",
+        "Generate sales report visualizations"
       ],
       "architecture": {
-        "description": "Microservices architecture with separate services for booking, payments, notifications, and user management.",
+        "description": "Model-View-Controller (MVC) architecture",
         "components": [
           {
-            "name": "API Gateway",
-            "description": "Single entry point handling authentication, rate limiting, and request routing"
+            "name": "Model",
+            "description": "Provides a representation of the data stored in the database"
           },
           {
-            "name": "Booking Service",
-            "description": "Core booking logic with availability management"
+            "name": "View",
+            "description": "Displays visualizations to the user"
           },
           {
-            "name": "Notification Service",
-            "description": "Handles SMS and email notifications via queues"
-          },
-          {
-            "name": "Payment Service",
-            "description": "Payment processing and invoice generation"
+            "name": "Controller",
+            "description": "Handles all requests and responses whenever a user accesses the website"
           }
         ]
       },
       "features": [
         {
-          "title": "Real-time Availability",
-          "description": "Live calendar updates with timezone support"
+          "title": "Account Creation",
+          "description": "Admins can add users according to the employees currently operating the website"
         },
         {
-          "title": "Automated Reminders",
-          "description": "SMS and email reminders 24h and 1h before appointments"
+          "title": "Delivery Tracking",
+          "description": "Each delivery can be reviewed in detail, allowing users to monitor stock"
         },
         {
-          "title": "Payment Integration",
-          "description": "Stripe integration for deposits and full payments"
+          "title": "Stock Management",
+          "description": "Users can manipulate stock, so the actual data can be evaluated"
         },
         {
-          "title": "Staff Management",
-          "description": "Role-based access and scheduling for multiple staff members"
-        },
-        {
-          "title": "Analytics Dashboard",
-          "description": "Revenue and booking analytics with export functionality"
+          "title": "Sales Report",
+          "description": "Daily and monthly revenue reports"
         }
       ],
       "database": {
-        "schema": "Normalized schema with separate tables for bookings, customers, services, and staff",
+        "schema": "Stores data centrally",
         "tables": [
-          "Stores all booking records with status tracking"
+          "Stores every customer order along with its details and delivery status"
         ]
       },
       "api": {
         "endpoints": [
-          "Get available time slots for a service",
-          "Create a new booking",
-          "Update booking details or status",
-          "Cancel a booking"
+          "User authentication",
+          "Sign out of the website",
+          "Get data of users who can operate the website",
+          "Add a new user",
+          "Update user data",
+          "Delete user data",
+          "View existing product data",
+          "Add product data",
+          "Update product data",
+          "Delete product data",
+          "View purchase transaction data",
+          "Add a new purchase transaction",
+          "Update purchase transaction data",
+          "Delete purchase transaction data",
+          "View delivery data",
+          "Add new delivery data",
+          "Update delivery data",
+          "Delete delivery data",
+          "View user activity history",
+          "View user profile information"
         ]
       },
       "challenges": [
         {
-          "title": "Timezone Handling",
-          "description": "Users booking from different timezones caused scheduling conflicts.",
-          "solution": "Implemented UTC storage with client-side timezone conversion and explicit timezone selection during booking."
+          "title": "Implementing Dynamic Tables",
+          "description": "Users can dynamically add or remove products while creating an invoice. Every change must update the product list, subtotal, total price, and the data sent to the server in real time without refreshing the page.",
+          "solution": "Used JavaScript DOM manipulation to dynamically add and remove table rows, recalculate the subtotal and transaction total automatically, and synchronize form data before it is sent to the backend."
         },
         {
-          "title": "Concurrent Bookings",
-          "description": "Race conditions when multiple users tried to book the same slot.",
-          "solution": "Implemented optimistic locking with Redis distributed locks for critical booking operations."
+          "title": "Reusable Code Implementation",
+          "description": "During the implementation stage, redundant program code caused the file size to grow.",
+          "solution": "Use of utilities that can be reused multiple times, so they only need to be defined once."
+        },
+        {
+          "title": "Technology Resistance",
+          "description": "Most users are elderly with varying levels of technology understanding, so a simple interface design and user flow were required.",
+          "solution": "Simplified navigation, used familiar interface elements, and provided information and instructions that are easy to understand."
         }
       ],
       "lessonsLearned": [
-        "Distributed locking is essential for high-traffic booking systems",
-        "Clear timezone communication prevents most scheduling disputes",
-        "Queue-based notifications scale better than direct calls",
-        "Comprehensive logging saves hours during production issues"
+        "Experience in implementing scalable features. The importance of using reusable code.",
+        "Implementing an interactive and simple interface design"
       ],
       "futureImprovements": [
-        "Add AI-powered scheduling optimization",
-        "Implement video consultation integration",
-        "Build mobile app with push notifications",
-        "Add multi-language support"
+        "Evaluate the complexity of the implemented program code",
+        "Develop real-time features"
       ]
     },
-    "smart-hydroponic": {
-      "shortDescription": "IoT-based automated hydroponic farming with real-time monitoring, automated nutrient dosing, and mobile app control.",
-      "description": "An intelligent hydroponic system that automates plant cultivation through IoT sensors, automated nutrient management, and machine learning-based growth optimization.",
-      "overview": "Smart Hydroponic is an end-to-end IoT solution for automated soilless farming. It monitors pH, EC, temperature, humidity, and light levels, automatically adjusting nutrient solutions for optimal plant growth.",
-      "problem": "Traditional hydroponic farming requires constant manual monitoring and adjustment. Small errors in nutrient levels can destroy entire crops, making it risky for beginners and time-consuming for experts.",
+    "meeting-dosen-website": {
+      "shortDescription": "A website used as a planning medium between lecturers and students to handle the dense academic schedule.",
+      "description": "A web platform that lets students book consultation slots with lecturers and manages meeting schedules automatically.",
+      "overview": "Meeting Dosen Website simplifies academic consultations. Students can view lecturer availability, book a time slot, and receive automatic reminders.",
+      "problem": "Students struggled to arrange meetings with lecturers due to manual scheduling, overlapping slots, and no notifications.",
       "objectives": [
-        "Automate nutrient dosing based on real-time sensor data",
-        "Provide mobile app for remote monitoring and control",
-        "Use ML to predict optimal growing conditions",
-        "Reduce water usage by 90% compared to traditional farming",
-        "Enable beginner-friendly operation with automated alerts"
+        "Allow students to book lecturer slots online",
+        "Prevent double-booking of time slots",
+        "Send automatic reminders before meetings",
+        "Provide a meeting history for both parties"
       ],
       "architecture": {
-        "description": "Edge computing architecture with ESP32 controllers, MQTT communication, and cloud backend for data analysis.",
+        "description": "Modular monolith architecture with a Next.js frontend and a Golang backend, backed by PostgreSQL and Redis.",
         "components": [
           {
-            "name": "Sensor Nodes",
-            "description": "ESP32-based nodes collecting pH, EC, temperature, humidity data"
+            "name": "Frontend Application",
+            "description": "Next.js interface for students and lecturers."
           },
           {
-            "name": "MQTT Broker",
-            "description": "Message broker for real-time sensor data transmission"
+            "name": "Golang Endpoint",
+            "description": "Provides endpoints and manages the system logic."
           },
           {
-            "name": "Backend API",
-            "description": "Data processing, storage, and ML inference"
+            "name": "Slot Lock Service",
+            "description": "Uses Redis to prevent double booking"
           },
           {
-            "name": "Mobile App",
-            "description": "Cross-platform app for monitoring and control"
+            "name": "Notification Worker",
+            "description": "Sends email reminders"
           }
         ]
       },
       "features": [
         {
-          "title": "Real-time Monitoring",
-          "description": "Live sensor data with historical trends"
+          "title": "Slot Booking",
+          "description": "Students book available consultation slots"
         },
         {
-          "title": "Auto Nutrient Dosing",
-          "description": "Automated pH and EC adjustment"
+          "title": "Availability View",
+          "description": "Lecturers set and manage their open slots"
         },
         {
-          "title": "Growth Prediction",
-          "description": "ML-based yield estimation"
+          "title": "Automatic Reminders",
+          "description": "Notifications are sent before each meeting"
         },
         {
-          "title": "Alert System",
-          "description": "Push notifications for critical conditions"
+          "title": "Meeting History",
+          "description": "Records of past and upcoming meetings"
         },
         {
-          "title": "Remote Control",
-          "description": "Control pumps and lights from mobile app"
+          "title": "Calendar Timeline Dashboard",
+          "description": "A timeline-oriented view of the calendar"
+        },
+        {
+          "title": "User Account Management",
+          "description": "Admins can manage user access rights"
         }
       ],
+      "database": {
+        "schema": "Tables to store the booking data that is created.",
+        "tables": [
+          "Stores each meeting along with its time range and its users"
+        ]
+      },
+      "api": {
+        "endpoints": [
+          "Authenticate users using JWT",
+          "Register a new user account",
+          "Renew the access token using a refresh token",
+          "View and update the user profile",
+          "View the available lecturer schedules",
+          "Create a new booking",
+          "View all booking data",
+          "View booking history by student",
+          "View the list of bookings by lecturer",
+          "Confirm booking requests",
+          "Reject booking requests",
+          "Cancel a booking",
+          "View the list of user notifications",
+          "Mark all notifications as read",
+          "Build real-time communication through WebSocket",
+          "Provide application metrics for Prometheus and Grafana",
+          "View the background worker status",
+          "Retry messages in the Dead Letter Queue (DLQ)"
+        ]
+      },
       "challenges": [
         {
-          "title": "Sensor Calibration",
-          "description": "pH and EC sensors drifted over time, affecting accuracy.",
-          "solution": "Implemented automatic calibration routines and periodic recalibration reminders."
+          "title": "Booking Logic Implementation",
+          "description": "A booking can be created only when there is no conflicting user or schedule.",
+          "solution": "Implemented database queries using transactions."
         },
         {
-          "title": "Network Reliability",
-          "description": "WiFi connectivity issues in greenhouse environments.",
-          "solution": "Added offline mode with local storage and sync when connection restored."
+          "title": "Race Condition",
+          "description": "Two users are booking the same time slot and lecturer at the same time.",
+          "solution": "Introduced an idempotency key, so the system can detect conflicting queries from the two users or more."
         }
       ],
       "lessonsLearned": [
-        "Sensor redundancy is crucial for critical measurements",
-        "Offline-first design is essential for IoT applications",
-        "User-friendly calibration process reduces support burden",
-        "Modular hardware design enables easier repairs and upgrades"
+        "Clear communication of meeting rules is important for both lecturers and students.",
+        "A scalable system is essential for future updates."
       ],
       "futureImprovements": [
-        "Add computer vision for plant health monitoring",
-        "Implement predictive maintenance for equipment",
-        "Expand to support multiple crop types with specific profiles"
+        "Integrate the system with the Informatics Study Program of Universitas Telkom Surabaya.",
+        "Deliver a mobile application integrated with the campus application."
+      ]
+    },
+    "school-timetabling": {
+      "shortDescription": "An optimization algorithm used for arranging the timetable of an SMP school.",
+      "description": "A system that automatically generates school timetables by satisfying teacher, class, and room constraints.",
+      "overview": "School timetabling was developed to cut down the time needed to create timetables at SMP Negeri 5 Jombang. Based on the evaluation conducted, the developed algorithm is able to reduce the time significantly.",
+      "problem": "Creating the school timetable manually takes time and is prone to conflicts between teachers, classes, and rooms. Scheduling was compiled within 3 - 5 days.",
+      "objectives": [
+        "Reduce the time needed to create timetables",
+        "Help the school implement the timetable"
       ],
-      "iotDetails": {
-        "powerSupply": "12V 5A power supply with 5V buck converter for ESP32",
-        "cloudIntegration": "AWS IoT Core for secure MQTT communication and data storage in DynamoDB",
-        "hardware": [
-          { "description": "Main microcontroller" },
-          { "description": "Analog pH measurement" },
-          { "description": "Electrical conductivity measurement" },
-          { "description": "Temperature and humidity sensor" },
-          { "description": "Nutrient dosing" },
-          { "description": "Pump and light control" }
-        ],
-        "sensors": [
-          { "purpose": "Measure solution acidity" },
-          { "purpose": "Measure nutrient concentration" },
-          { "purpose": "Monitor temperature and humidity" },
-          { "purpose": "Detect low water conditions" }
+      "features": [
+        {
+          "title": "Conflict Detection",
+          "description": "Automatically highlights overlapping assignments"
+        },
+        {
+          "title": "Manual Adjustment",
+          "description": "Drag-and-drop editing after generation"
+        },
+        {
+          "title": "Export",
+          "description": "Download the schedule as a spreadsheet"
+        }
+      ],
+      "codeCaption": "Fitness evaluation of the genetic algorithm",
+      "challenges": [
+        {
+          "title": "Finding the Most Efficient Code Flow",
+          "description": "The program code is not only implemented on the algorithm, but the effectiveness of code execution is also considered.",
+          "solution": "Conducted research on the program code that would be implemented."
+        },
+        {
+          "title": "Pipeline Design",
+          "description": "The flow of the program code greatly affects the output. Therefore, designing the pipeline requires a more careful strategy.",
+          "solution": "Compared a collection of strategies that were gathered."
+        }
+      ],
+      "lessonsLearned": [
+        "Implementing more efficient program code.",
+        "How to write scientific papers."
+      ],
+      "result": "The timetable can be implemented with a 95.84% feasibility rate, with a computing time of around 28 minutes.",
+      "futureImprovements": [
+        "Implement the system on a school-wide scale",
+        "Adapt to more efficient technologies"
+      ]
+    },
+    "telkomsel-website": {
+      "shortDescription": "Internal website for telecommunication operators that monitors the hajj quota stock.",
+      "description": "A high-traffic website that displays telecom packages and promotions while providing customers access to their account services.",
+      "overview": "Telkomsel Website is a corporate web platform built to handle millions of visits, displaying packages, promos, and account dashboards with fast load times.",
+      "problem": "Sales act as the intermediary between the hajj travel package provider and the pilgrims in offering the available package options. However, the absence of an adequate monitoring system causes the pricing process by sales to be less controlled, so there is a potential mismatch in the price offered to the pilgrims.",
+      "objectives": [
+        "Provide structured product sales reports",
+        "Provide a history of user activity in the system",
+        "Provide transaction information accompanied by shipping receipt photo documentation",
+        "Improve monitoring of the sales activities currently on duty"
+      ],
+      "features": [
+        {
+          "title": "Admin Dashboard",
+          "description": "Displays quota sales information and total revenue"
+        },
+        {
+          "title": "Inventory Management",
+          "description": "Users can manage product and merchandise stock"
+        },
+        {
+          "title": "Sales Assignment",
+          "description": "Supervisors and admins can assign work locations to sales"
+        },
+        {
+          "title": "Transaction History",
+          "description": "Supervisors and admins can view the user transaction history."
+        }
+      ],
+      "architecture": {
+        "description": "Model-View-Controller (MVC) architecture",
+        "components": [
+          {
+            "name": "Model",
+            "description": "Provides a representation of the data stored in the database"
+          },
+          {
+            "name": "View",
+            "description": "Displays visualizations to the user"
+          },
+          {
+            "name": "Controller",
+            "description": "Handles all requests and responses when a user accesses the website"
+          }
         ]
-      }
+      },
+      "database": {
+        "schema": "",
+        "tables": [
+          "Stores transaction information"
+        ]
+      },
+      "api": {
+        "endpoints": [
+          "Authenticate users and provide a session",
+          "Display sales and transaction statistics",
+          "Manage user data",
+          "Manage product data",
+          "Manage merchandise data",
+          "Manage sales assignment locations",
+          "Manage sales scheduling",
+          "Display transaction history",
+          "Create a new transaction",
+          "Approve transaction payment methods",
+          "Upload transaction proof",
+          "Download transaction history",
+          "Display the inventory change history"
+        ]
+      },
+      "challenges": [
+        {
+          "title": "Implementation Planning",
+          "description": "At this stage, the developer team had very minimal information during planning, and there was no SPKL (work implementation order) in building the system.",
+          "solution": "Made a temporary plan with the other developers to reduce implementation errors."
+        },
+        {
+          "title": "Inconsistent User Requests",
+          "description": "After the developer team implemented several features, the user side felt the need to change features that were going to be or had been implemented.",
+          "solution": "Noted all requirements and recorded the conclusions in the developer notes during the implementation process."
+        },
+        {
+          "title": "Database Query Optimization",
+          "description": "Over time, transaction data keeps growing. Choosing the right query becomes one of the important things regarding performance.",
+          "solution": "Ran trials to obtain the query with the most optimal performance, and added pagination when the data becomes too large."
+        }
+      ],
+      "lessonsLearned": [
+        "A proactive attitude when handling requests from unclear prospective users.",
+        "It is advisable to create a shared-understanding document before implementing the system."
+      ]
+    },
+    "reservasi-ruangan-rapat": {
+      "shortDescription": "Meeting room reservation system using the company's internal website.",
+      "description": "A Laravel web application for meeting room reservations, monitoring scheduled agendas, and managing reservations online at PT. Multi Spunindo Jaya Tbk.",
+      "overview": "A Laravel web application for meeting room reservations, monitoring scheduled agendas, and managing reservations online at PT. Multi Spunindo Jaya Tbk.",
+      "problem": "The front desk team had difficulty determining the availability of a room for meetings, and manual recording makes the data prone to loss.",
+      "objectives": [
+        "Show room availability",
+        "Prevent conflicting reservations",
+        "Make it easy for employees to book and cancel rooms",
+        "Provide an admin overview of all reservations",
+        "Manage the reservation application in a single website"
+      ],
+      "architecture": {
+        "description": "Model-View-Controller (MVC) architecture",
+        "components": [
+          {
+            "name": "Model",
+            "description": "Provides a representation of the data stored in the database"
+          },
+          {
+            "name": "View",
+            "description": "Displays visualizations to the user"
+          },
+          {
+            "name": "Controller",
+            "description": "Handles all requests and responses when a user accesses the website"
+          }
+        ]
+      },
+      "features": [
+        {
+          "title": "Calendar View",
+          "description": "See all rooms and their bookings on a calendar"
+        },
+        {
+          "title": "Instant Booking",
+          "description": "Reservations can be made without having to visit the front desk"
+        },
+        {
+          "title": "Conflict Prevention",
+          "description": "The system automatically rejects overlapping reservations"
+        },
+        {
+          "title": "Admin Dashboard",
+          "description": "Manage rooms and review all user and reservation information"
+        },
+        {
+          "title": "Email Notification",
+          "description": "Users can follow the progress of the reservation process via email"
+        }
+      ],
+      "database": {
+        "schema": "Uses MySQL for the storage of the entire database",
+        "tables": [
+          "Stores every reservation along with its room, user, and time range"
+        ]
+      },
+      "api": {
+        "endpoints": [
+          "Display the page of the selected module.",
+          "Save new data on the selected module.",
+          "Display the add, detail, or edit page dynamically.",
+          "Update data on the selected module.",
+          "Delete data on the selected module."
+        ]
+      },
+      "challenges": [
+        {
+          "title": "Adapting the Program Code Template",
+          "description": "The program code used is an Argon template, where the design is already provided and ready to be used in the configuration.",
+          "solution": "Thoroughly read the entire flow of the program code and store the display configuration in the database."
+        },
+        {
+          "title": "Presence of Higher Authority",
+          "description": "When reserving a meeting room, there is a higher authority in the company that can make reservations on schedules that have already been booked by other users.",
+          "solution": "Provided higher access rights so that they can reserve rooms and change the booking schedules of other users through the front desk."
+        }
+      ],
+      "lessonsLearned": [
+        "Conducting regular discussions with stakeholders every week to clarify needs, obtain feedback, and ensure development stays aligned with the project goals.",
+        "Applying the reusable code principle by creating reusable components and functions so development becomes more consistent, easier to maintain, and reduces code duplication.",
+        "Making it a habit to write documentation during development, including feature documentation, system structure, and implementation changes, to ease collaboration and application maintenance."
+      ],
+      "futureImprovements": [
+        "Add real-time features with Laravel Reverb"
+      ]
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Akbar Muhammad Sadat | Engineering Portfolio",
-    "description": "Backend Engineer, AI Engineer, and IoT Developer. Building scalable systems with a passion for clean, documented software."
+    "description": "Backend Engineer, AI Engineer, and IoT Developer. Building scalable systems with a passion for clean, well-documented software."
   },
   "nav": {
     "home": "Home",
@@ -13,7 +13,7 @@
     "resumePdf": "Resume PDF"
   },
   "footer": {
-    "rights": "All rights reserved."
+    "rights": "Made with all my heart"
   },
   "aria": {
     "github": "GitHub profile",
@@ -24,21 +24,21 @@
   "buttons": {
     "viewProjects": "View Projects",
     "downloadPortfolio": "Download Portfolio",
-    "readCaseStudy": "Read Case Study",
+    "readCaseStudy": "Read More",
     "readMore": "Read More",
-    "viewCaseStudy": "View Case Study",
+    "viewCaseStudy": "Read More",
     "readArticle": "Read Article",
-    "verifyCredential": "Verify Credential",
+    "verifyCredential": "Verify Certificate",
     "sendEmail": "Send Email",
     "downloadResume": "Download Resume PDF",
     "backToProjects": "Back to Projects",
     "goHome": "Go Home",
-    "goBack": "Go Back",
+    "goBack": "Back",
     "liveDemo": "Live Demo"
   },
   "status": {
     "completed": "completed",
-    "inProgress": "in-progress",
+    "inProgress": "in progress",
     "archived": "archived",
     "implemented": "implemented",
     "planned": "planned"
@@ -54,16 +54,29 @@
     "backend": "Backend Frameworks",
     "database": "Database",
     "cloudDevops": "Cloud & DevOps",
-    "aiMl": "AI/ML",
+    "aiMl": "AI / ML",
     "iot": "IoT"
   },
   "profile": {
-    "bio": "Passionate engineer with expertise in building scalable backend systems, AI solutions, and IoT applications. Focused on creating efficient, maintainable, and well-documented software.",
-    "summary": "Engineering professional with hands-on experience in developing production-ready applications. Specialized in backend architecture, machine learning integration, and IoT systems. Committed to writing clean code and comprehensive documentation."
+    "bio": "A 22-year-old graduate of the Informatics program at Telkom University Surabaya with an interest in web development and Artificial Intelligence. Experienced in developing scheduling optimization projects, intelligent decision support systems based on Python, and company internal web applications using the Laravel framework. Skilled in programming, web application development, data analysis, and writing technical documentation. Additionally, experience as a teaching assistant has strengthened communication skills, team collaboration, and the ability to deliver material effectively. Known as an individual with strong problem-solving abilities, capable of quickly adapting to new technologies and work environments, and driven by a high willingness to learn. Ready to contribute professionally to support the achievement of organizational goals.",
+    "summary": "I have experience developing Laravel-based internal applications, serving as a Teaching Assistant, conducting research on scheduling optimization using metaheuristic algorithms, and building software solutions in the fields of Backend Engineering and Artificial Intelligence."
   },
   "loading": "Loading...",
+  "externalLink": {
+    "title": "You are leaving this website",
+    "description": "You will be redirected to an external website.",
+    "destination": "Destination",
+    "cancel": "No",
+    "continue": "Yes, continue",
+    "close": "Close"
+  },
+  "code": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyCode": "Copy code"
+  },
   "notFound": {
     "title": "Page Not Found",
-    "desc": "The page you're looking for doesn't exist or has been moved."
+    "desc": "The page you are looking for does not exist or has been moved."
   }
 }

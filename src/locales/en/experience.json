@@ -4,20 +4,30 @@
   "technologies": "Technologies",
   "items": {
     "exp-1": {
-      "description": "Leading backend development for enterprise applications, designing scalable microservices architecture, and mentoring junior developers.",
+      "description": "Assisted lecturers in delivering practicum sessions for Basic Programming (Go), Algorithms and Data Structures (C++), Computer Networks, and Fundamentals of Artificial Intelligence (Python).",
       "achievements": [
-        "Designed and implemented microservices architecture serving 1M+ daily active users",
-        "Reduced API response time by 60% through optimization and caching strategies",
-        "Established CI/CD pipelines reducing deployment time from hours to minutes",
-        "Led team of 5 engineers in delivering critical business features"
+        "Guided students during practicum activities.",
+        "Provided guidance on solving assignments and debugging programs.",
+        "Assisted with the evaluation and grading process of practicums.",
+        "Prepared and explained practicum material to students."
       ]
     },
     "exp-2": {
-      "description": "Developed full-stack web applications for various clients, from MVP to production-ready systems.",
+      "description": "Developed the company's internal website as a Full Stack Developer using Laravel to monitor internet quota sales and hajj pilgrims merchandise, including deploying and configuring the application on a VPS.",
       "achievements": [
-        "Built booking system handling 10,000+ monthly transactions",
-        "Implemented real-time notification system using WebSocket",
-        "Created automated testing suite with 85% code coverage"
+        "Built frontend and backend features using Laravel.",
+        "Deployed the application to a VPS.",
+        "Configured the Linux server.",
+        "Collaborated with the Information Systems team in developing internal applications."
+      ]
+    },
+    "exp-3": {
+      "description": "Developed the interface of a meeting room reservation website using Laravel as a Frontend Developer, from drafting the blueprint and implementing features to the development stage according to company needs.",
+      "achievements": [
+        "Designed the application page blueprint.",
+        "Implemented the user interface using Laravel Blade.",
+        "Collaborated with the MIS team during the development process.",
+        "Adapted the implementation based on user needs."
       ]
     }
   }

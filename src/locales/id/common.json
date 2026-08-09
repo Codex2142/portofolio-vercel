@@ -13,7 +13,7 @@
     "resumePdf": "Resume PDF"
   },
   "footer": {
-    "rights": "Hak cipta dilindungi."
+    "rights": "Dibuat dengan sepenuh hati"
   },
   "aria": {
     "github": "Profil GitHub",
@@ -24,9 +24,9 @@
   "buttons": {
     "viewProjects": "Lihat Proyek",
     "downloadPortfolio": "Unduh Portofolio",
-    "readCaseStudy": "Baca Studi Kasus",
+    "readCaseStudy": "Lebih Detail",
     "readMore": "Baca Selengkapnya",
-    "viewCaseStudy": "Lihat Studi Kasus",
+    "viewCaseStudy": "Lebih Detail",
     "readArticle": "Baca Artikel",
     "verifyCredential": "Verifikasi Sertifikat",
     "sendEmail": "Kirim Email",
@@ -58,10 +58,23 @@
     "iot": "IoT"
   },
   "profile": {
-    "bio": "Engineer yang antusias dengan keahlian dalam membangun sistem backend yang skalabel, solusi AI, dan aplikasi IoT. Berfokus pada pembuatan perangkat lunak yang efisien, mudah dirawat, dan terdokumentasi dengan baik.",
-    "summary": "Profesional engineering dengan pengalaman langsung dalam mengembangkan aplikasi siap produksi. Spesialisasi pada arsitektur backend, integrasi machine learning, dan sistem IoT. Berkomitmen menulis kode yang bersih dan dokumentasi yang lengkap."
+    "bio": "Alumni mahasiswa Informatika Universitas Telkom Surabaya berusia 22 tahun. yang memiliki ketertarikan pada bidang pengembangan web dan kecerdasan buatan (Artificial Intelligence). Berpengalaman mengembangkan proyek optimasi penjadwalan, sistem pendukung  keputusan cerdas berbasis Python, serta aplikasi web internal perusahaan menggunakan framework Laravel. Memiliki  kompetensi dalam pemrograman, pengembangan aplikasi web, analisis data, dan penyusunan dokumentasi teknis.  Selain itu, memiliki pengalaman sebagai asisten dosen yang memperkuat kemampuan komunikasi, kolaborasi tim, serta  penyampaian materi secara efektif. Dikenal sebagai individu yang memiliki kemampuan pemecahan masalah, cepat  beradaptasi dengan teknologi dan lingkungan kerja baru, serta memiliki semangat belajar yang tinggi. Siap memberikan  kontribusi secara profesional dalam mendukung pencapaian tujuan organisasi. ",
+    "summary": "Saya memiliki pengalaman mengembangkan aplikasi internal berbasis Laravel, menjadi Asisten Dosen, melakukan penelitian optimasi penjadwalan menggunakan algoritma metaheuristik, serta membangun solusi perangkat lunak di bidang Backend Engineering, serta Artificial Intelligence."
   },
   "loading": "Memuat...",
+  "externalLink": {
+    "title": "Anda akan meninggalkan website ini",
+    "description": "Anda akan diarahkan ke website eksternal.",
+    "destination": "Tujuan",
+    "cancel": "Tidak",
+    "continue": "Ya, lanjutkan",
+    "close": "Tutup"
+  },
+  "code": {
+    "copy": "Salin",
+    "copied": "Tersalin",
+    "copyCode": "Salin kode"
+  },
   "notFound": {
     "title": "Halaman Tidak Ditemukan",
     "desc": "Halaman yang Anda cari tidak ada atau telah dipindahkan."

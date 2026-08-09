@@ -4,6 +4,7 @@
   "contactInfo": "Informasi Kontak",
   "labels": {
     "email": "Email",
+    "phone": "Telepon",
     "location": "Lokasi"
   }
 }

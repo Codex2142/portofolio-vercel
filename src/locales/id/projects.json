@@ -1,7 +1,7 @@
 {
   "list": {
     "title": "Proyek",
-    "description": "Kumpulan proyek engineering yang menampilkan pengembangan backend, sistem IoT, dan solusi AI."
+    "description": "Kumpulan proyek engineering yang menampilkan pengembangan backend, dan Pengembangan Kecerdasan Buatan"
   },
   "detail": {
     "backToProjects": "Kembali ke Proyek",
@@ -26,6 +26,7 @@
       "lessons": "Pelajaran yang Dipetik",
       "iot": "Hardware & IoT",
       "future": "Perbaikan di Masa Depan",
+      "result": "Hasil",
       "gallery": "Galeri",
       "code": "Implementasi"
     },
@@ -48,172 +49,437 @@
     }
   },
   "content": {
-    "booking-system": {
-      "shortDescription": "Platform booking kelas enterprise dengan ketersediaan real-time, penjadwalan otomatis, dan integrasi pembayaran.",
-      "description": "Sistem booking komprehensif yang dirancang untuk bisnis berbasis layanan. Menampilkan pembaruan ketersediaan real-time, pengingat janji temu otomatis, dukungan multi-lokasi, dan pemrosesan pembayaran yang mulus.",
-      "overview": "Sistem Booking Cerdas adalah aplikasi full-stack yang dibangun untuk menangani penjadwalan janji temu volume tinggi untuk bisnis layanan. Ini memproses lebih dari 10.000 pemesanan setiap bulan dengan uptime 99,9%.",
-      "problem": "Bisnis layanan kesulitan dengan double-booking, janji temu yang terlewat, dan proses penjadwalan yang tidak efisien. Solusi yang ada terlalu mahal atau tidak memiliki opsi kustomisasi yang diperlukan.",
+    "manajemen-air-minum-website": {
+      "shortDescription": "Aplikasi web untuk mengelola penjualan air minum, pesanan pelanggan, pelacakan pengiriman, dan manajemen stok.",
+      "description": "Platform manajemen lengkap untuk bisnis air minum, mencakup penerimaan pesanan, penjadwalan pengiriman, dan kontrol inventaris.",
+      "overview": "Manajemen Air Minum Website adalah aplikasi full-stack laravel yang mendigitalkan operasional distributor air minum. Aplikasi ini menangani pesanan, pengiriman, dan stok melalui dasbor yang sederhana.",
+      "problem": "Salah satu UMKM menggunakan pencatatan manual dengan buku, yang menyebabkan rawan hilang jika tidak disimpan dengan baik. Pihak mitra juga menambahkan bahwa seiring bergantinya waktu maka harga produk juga ikut berubah.",
       "objectives": [
-        "Mengurangi konflik pemesanan sebesar 95%",
-        "Mengotomatiskan pengingat janji temu melalui SMS dan email",
-        "Mendukung manajemen multi-lokasi dan multi-staf",
-        "Mengintegrasikan dengan gateway pembayaran populer",
-        "Menyediakan pembaruan ketersediaan real-time"
+        "Mengubah manajemen menjadi digital",
+        "menjaga catatan dengan akurat",
+        "Menghasilkan visualisasi laporan penjualan"
       ],
       "architecture": {
-        "description": "Arsitektur microservices dengan layanan terpisah untuk booking, pembayaran, notifikasi, dan manajemen pengguna.",
+        "description": "Arsitektur Model-View-Controller (MVC)",
         "components": [
-          { "name": "API Gateway", "description": "Titik masuk tunggal yang menangani autentikasi, pembatasan laju, dan perutean permintaan" },
-          { "name": "Layanan Booking", "description": "Logika booking inti dengan manajemen ketersediaan" },
-          { "name": "Layanan Notifikasi", "description": "Menangani notifikasi SMS dan email melalui antrean" },
-          { "name": "Layanan Pembayaran", "description": "Pemrosesan pembayaran dan pembuatan faktur" }
+          {
+            "name": "Model",
+            "description": "Memberikan representasi bentuk dari data yang disimpan pada database"
+          },
+          {
+            "name": "View",
+            "description": "Memberikan tampilan visualisasi kepada pengguna"
+          },
+          {
+            "name": "Controller",
+            "description": "Mengatur semua request dan response setiap pengguna mengakses website"
+          }
         ]
       },
       "features": [
         {
-          "title": "Ketersediaan Real-time",
-          "description": "Pembaruan kalender langsung dengan dukungan zona waktu"
+          "title": "Pembuatan Akun",
+          "description": "Admin dapat menambahkan pengguna sesuai dengan pekerja yang sedang mengoperasikan website"
         },
         {
-          "title": "Pengingat Otomatis",
-          "description": "Pengingat SMS dan email 24 jam dan 1 jam sebelum janji temu"
+          "title": "Pelacakan Pengiriman",
+          "description": "Setiap pengiriman dapat ditinjau secara detail, sehingga pengguna dapat memantau stok"
         },
         {
-          "title": "Integrasi Pembayaran",
-          "description": "Integrasi Stripe untuk deposit dan pembayaran penuh"
+          "title": "Manajemen Stok",
+          "description": "Pengguna dapat memanipulasi stok, sehingga data aktual dapat dievaluasi"
         },
         {
-          "title": "Manajemen Staf",
-          "description": "Akses berbasis peran dan penjadwalan untuk beberapa anggota staf"
-        },
-        {
-          "title": "Dasbor Analitik",
-          "description": "Analitik pendapatan dan booking dengan fungsionalitas ekspor"
+          "title": "Laporan Penjualan",
+          "description": "Laporan pendapatan harian dan bulanan"
         }
       ],
       "database": {
-        "schema": "Skema normalisasi dengan tabel terpisah untuk booking, pelanggan, layanan, dan staf",
+        "schema": "menyimpan data secara terpusat",
         "tables": [
-          "Menyimpan semua catatan booking dengan pelacakan status"
+          "Menyimpan setiap pesanan pelanggan beserta detail dan status pengiriman"
         ]
       },
       "api": {
         "endpoints": [
-          "Dapatkan slot waktu yang tersedia untuk sebuah layanan",
-          "Buat booking baru",
-          "Perbarui detail atau status booking",
-          "Batalkan sebuah booking"
+          "Autentikasi pengguna",
+          "Meninggalkan website",
+          "Mendapatkan data pengguna yang dapat mengoperasikan website ini",
+          "Menambahkan pengguna baru",
+          "Mengubah data pengguna",
+          "Menghapus data pengguna",
+          "Melihat data produk yang ada",
+          "Menambahkan data produk",
+          "Mengubah data produk",
+          "Menghapus data produk",
+          "Melihat data transaksi pembelian",
+          "Menambahkan transaksi pembelian baru",
+          "Mengubah data transaksi pembelian",
+          "Menghapus data transaksi pembelian",
+          "Melihat data pengiriman",
+          "Menambahkan data pengiriman baru",
+          "Mengubah data pengiriman",
+          "Menghapus data pengiriman",
+          "Melihat riwayat aktivitas pengguna",
+          "Melihat informasi profil pengguna"
         ]
       },
       "challenges": [
         {
-          "title": "Penanganan Zona Waktu",
-          "description": "Pengguna yang booking dari zona waktu yang berbeda menyebabkan konflik penjadwalan.",
-          "solution": "Mengimplementasikan penyimpanan UTC dengan konversi zona waktu sisi klien dan pemilihan zona waktu eksplisit selama booking."
+          "title": "Implementasi Tabel Dinamis",
+          "description": "Pengguna dapat menambahkan maupun menghapus produk secara dinamis saat membuat invoice. Setiap perubahan harus memperbarui daftar produk, subtotal, total harga, dan data yang akan dikirim ke server secara real-time tanpa me-refresh halaman.",
+          "solution": "Menggunakan manipulasi JavaScript DOM untuk menambah dan menghapus baris tabel secara dinamis, menghitung ulang subtotal dan total transaksi secara otomatis, serta menyinkronkan data formulir sebelum dikirim ke backend."
         },
         {
-          "title": "Booking Bersamaan",
-          "description": "Kondisi balapan (race condition) ketika beberapa pengguna mencoba memesan slot yang sama.",
-          "solution": "Mengimplementasikan penguncian optimistik dengan kunci terdistribusi Redis untuk operasi booking kritis."
+          "title": "Implementasi Reusable Code",
+          "description": "Dalam tahap implementasi, kode program yang redundan mengakibatkan ukuran file membesar.",
+          "solution": "Penggunaan utilitas yang dapat dipakai berkali-kali, sehingga cukup mendefinisikan sekali saja."
+        },
+        {
+          "title": "Resistensi Teknologi",
+          "description": "Sebagian besar pengguna merupakan pengguna lanjut usia dengan tingkat pemahaman teknologi yang beragam, sehingga diperlukan desain antarmuka dan alur penggunaan yang sederhana.",
+          "solution": "Menyederhanakan navigasi, menggunakan elemen antarmuka yang familiar, serta memberikan informasi dan instruksi yang mudah dipahami."
         }
       ],
       "lessonsLearned": [
-        "Penguncian terdistribusi sangat penting untuk sistem booking lalu lintas tinggi",
-        "Komunikasi zona waktu yang jelas mencegah sebagian besar perselisihan penjadwalan",
-        "Notifikasi berbasis antrean lebih skalabel daripada panggilan langsung",
-        "Pencatatan yang komprehensif menghemat waktu berjam-jam selama masalah produksi"
+        "Pengalaman dalam implementasi fitur yang scalable. Pentingnya penggunaan reusable code",
+        "Implementasi desain antarmuka yang interaktif dan sederhana"
       ],
       "futureImprovements": [
-        "Menambahkan optimasi penjadwalan bertenaga AI",
-        "Mengimplementasikan integrasi konsultasi video",
-        "Membangun aplikasi seluler dengan notifikasi push",
-        "Menambahkan dukungan multi-bahasa"
+        "Melakukan evaluasi komplektitas kode program yang telah diimplementasikan",
+        "Pengembangan fitur real-time"
       ]
     },
-    "smart-hydroponic": {
-      "shortDescription": "Pertanian hidroponik otomatis berbasis IoT dengan pemantauan real-time, dosis nutrisi otomatis, dan kontrol aplikasi seluler.",
-      "description": "Sistem hidroponik cerdas yang mengotomatiskan budidaya tanaman melalui sensor IoT, manajemen nutrisi otomatis, dan optimasi pertumbuhan berbasis machine learning.",
-      "overview": "Hidroponik Cerdas adalah solusi IoT end-to-end untuk pertanian tanpa tanah otomatis. Ini memantau tingkat pH, EC, suhu, kelembaban, dan cahaya, secara otomatis menyesuaikan larutan nutrisi untuk pertumbuhan tanaman yang optimal.",
-      "problem": "Pertanian hidroponik tradisional membutuhkan pemantauan dan penyesuaian manual yang konstan. Kesalahan kecil pada tingkat nutrisi dapat menghancurkan seluruh tanaman, membuatnya berisiko bagi pemula dan memakan waktu bagi para ahli.",
+    "meeting-dosen-website": {
+      "shortDescription": "Website yang digunakan sebagai sarana perencanaan antara dosen dan mahasiswa dalam menangani padatnya jadwal kegiatan perkuliahan.",
+      "description": "Platform web yang memungkinkan mahasiswa memesan slot konsultasi dengan dosen dan mengelola jadwal pertemuan secara otomatis.",
+      "overview": "Meeting Dosen Website menyederhanakan konsultasi akademik. Mahasiswa dapat melihat ketersediaan dosen, memesan slot waktu, dan menerima pengingat otomatis.",
+      "problem": "Mahasiswa kesulitan mengatur pertemuan dengan dosen karena penjadwalan manual, slot yang tumpang tindih, dan tidak ada notifikasi.",
       "objectives": [
-        "Mengotomatiskan dosis nutrisi berdasarkan data sensor real-time",
-        "Menyediakan aplikasi seluler untuk pemantauan dan kontrol jarak jauh",
-        "Menggunakan ML untuk memprediksi kondisi pertumbuhan optimal",
-        "Mengurangi penggunaan air sebesar 90% dibandingkan dengan pertanian tradisional",
-        "Memungkinkan operasi yang ramah pemula dengan peringatan otomatis"
+        "Memungkinkan mahasiswa memesan slot dosen secara online",
+        "Mencegah pemesanan ganda pada slot waktu",
+        "Mengirim pengingat otomatis sebelum pertemuan",
+        "Menyediakan riwayat pertemuan bagi kedua belah pihak"
       ],
       "architecture": {
-        "description": "Arsitektur edge computing dengan kontroler ESP32, komunikasi MQTT, dan backend cloud untuk analisis data.",
+        "description": "Arsitektur modular monolith dengan frontend next.js dan backend golang, didukung postgre dan Redis.",
         "components": [
-          { "name": "Node Sensor", "description": "Node berbasis ESP32 yang mengumpulkan data pH, EC, suhu, kelembaban" },
-          { "name": "Broker MQTT", "description": "Broker pesan untuk transmisi data sensor real-time" },
-          { "name": "Backend API", "description": "Pemrosesan data, penyimpanan, dan inferensi ML" },
-          { "name": "Aplikasi Seluler", "description": "Aplikasi lintas platform untuk pemantauan dan kontrol" }
+          {
+            "name": "Aplikasi Frontend",
+            "description": "Antarmuka next.js untuk mahasiswa dan dosen."
+          },
+          {
+            "name": "Endpoint Golang",
+            "description": "Sebagai penyedia endpoint, dan mengatur logika sistem."
+          },
+          {
+            "name": "Layanan Kunci Slot",
+            "description": "Menggunakan Redis untuk mencegah pemesanan ganda"
+          },
+          {
+            "name": "Worker Notifikasi",
+            "description": "Mengirim pengingat email"
+          }
         ]
       },
       "features": [
         {
-          "title": "Pemantauan Real-time",
-          "description": "Data sensor langsung dengan tren historis"
+          "title": "Pemesanan Slot",
+          "description": "Mahasiswa memesan slot konsultasi yang tersedia"
         },
         {
-          "title": "Dosis Nutrisi Otomatis",
-          "description": "Penyesuaian pH dan EC otomatis"
+          "title": "Tampilan Ketersediaan",
+          "description": "Dosen mengatur dan mengelola slot yang terbuka"
         },
         {
-          "title": "Prediksi Pertumbuhan",
-          "description": "Estimasi hasil berbasis ML"
+          "title": "Pengingat Otomatis",
+          "description": "Notifikasi dikirim sebelum setiap pertemuan"
         },
         {
-          "title": "Sistem Peringatan",
-          "description": "Notifikasi push untuk kondisi kritis"
+          "title": "Riwayat Pertemuan",
+          "description": "Catatan pertemuan yang lalu dan akan datang"
         },
         {
-          "title": "Kontrol Jarak Jauh",
-          "description": "Kontrol pompa dan lampu dari aplikasi seluler"
+          "title": "Dasbor Visualisasi Timeline Kalender",
+          "description": "Tampilan berorientasi seperti garis waktu pada kalender"
+        },
+        {
+          "title": "Manajemen Akun Pengguna",
+          "description": "Admin dapat mengatur hak akses pengguna"
         }
       ],
+      "database": {
+        "schema": "Tabel untuk menyimpan data booking yang dibuat.",
+        "tables": [
+          "Menyimpan setiap pertemuan beserta rentang waktu dan penggunanya"
+        ]
+      },
+      "api": {
+        "endpoints": [
+          "Autentikasi pengguna menggunakan JWT",
+          "Registrasi akun pengguna baru",
+          "Memperbarui access token menggunakan refresh token",
+          "Melihat dan memperbarui profil pengguna",
+          "Melihat jadwal dosen yang tersedia",
+          "Membuat booking baru",
+          "Melihat seluruh data booking",
+          "Melihat riwayat booking berdasarkan mahasiswa",
+          "Melihat daftar booking berdasarkan dosen",
+          "Mengonfirmasi permintaan booking",
+          "Menolak permintaan booking",
+          "Membatalkan booking",
+          "Melihat daftar notifikasi pengguna",
+          "Menandai seluruh notifikasi sebagai telah dibaca",
+          "Membangun komunikasi real-time melalui WebSocket",
+          "Menyediakan metrik aplikasi untuk Prometheus dan Grafana",
+          "Melihat status background worker",
+          "Melakukan retry pada Dead Letter Queue (DLQ)"
+        ]
+      },
       "challenges": [
         {
-          "title": "Kalibrasi Sensor",
-          "description": "Sensor pH dan EC bergeser seiring waktu, memengaruhi akurasi.",
-          "solution": "Mengimplementasikan rutin kalibrasi otomatis dan pengingat kalibrasi berkala."
+          "title": "Implementasi Logika Booking",
+          "description": "Booking dapat dibuat jika tidak ada pengguna atau jadwal yang bentrok.",
+          "solution": "Mengimplementasikan query ke database menggunakan transaksi"
         },
         {
-          "title": "Keandalan Jaringan",
-          "description": "Masalah konektivitas WiFi di lingkungan rumah kaca.",
-          "solution": "Menambahkan mode offline dengan penyimpanan lokal dan sinkronisasi ketika koneksi pulih."
+          "title": "Race Condition",
+          "description": "Dua pengguna sedang melakukan booking pada waktu dan dosen yang sama.",
+          "solution": "menghadirkan idempotency_key, sehingga sistem dapat mengetahui query yang bentrok dari kedua pengguna atau lebih"
         }
       ],
       "lessonsLearned": [
-        "Redundansi sensor sangat penting untuk pengukuran kritis",
-        "Desain offline-first sangat penting untuk aplikasi IoT",
-        "Proses kalibrasi yang ramah pengguna mengurangi beban dukungan",
-        "Desain hardware modular memungkinkan perbaikan dan peningkatan yang lebih mudah"
+        "Komunikasi aturan pertemuan yang jelas penting bagi dosen dan mahasiswa.",
+        "Sistem yang skalabel sangat penting untuk pembaruan nantinya."
       ],
       "futureImprovements": [
-        "Menambahkan visi komputer untuk pemantauan kesehatan tanaman",
-        "Mengimplementasikan pemeliharaan prediktif untuk peralatan",
-        "Memperluas untuk mendukung beberapa jenis tanaman dengan profil spesifik"
+        "Mengintegrasikan sistem ke Prodi Informatika Universitas Telkom Surabaya.",
+        "Menghadirkan aplikasi mobile yang terintegrasi dengan aplikasi kampus."
+      ]
+    },
+    "school-timetabling": {
+      "shortDescription": "Algoritma optimasi yang digunakan dalam penyusunan jadwal sekolah SMP",
+      "description": "Sistem yang secara otomatis menghasilkan jadwal pelajaran sekolah dengan memenuhi batasan guru, kelas, dan ruangan.",
+      "overview": "School timetabling dikembangkan untuk memangkas waktu pembuatan jadwal pada SMP Negeri 5 Jombang. Algoritma yang dikembangkan mampu memangkas waktu secara signifikan berdasarkan evaluasi yang telah dilakukan.",
+      "problem": "Membuat jadwal pelajaran sekolah secara manual memakan waktu dan rentan konflik antara guru, kelas, dan ruangan. Penjadwalan disusun dengan waktu 3 - 5 hari.",
+      "objectives": [
+        "Memangkas waktu pembuatan jadwal",
+        "Membantu pihak sekolah dalam mengimplementasikan jadwal"
       ],
-      "iotDetails": {
-        "powerSupply": "Catu daya 12V 5A dengan konverter buck 5V untuk ESP32",
-        "cloudIntegration": "AWS IoT Core untuk komunikasi MQTT yang aman dan penyimpanan data di DynamoDB",
-        "hardware": [
-          { "description": "Mikrokontroler utama" },
-          { "description": "Pengukuran pH analog" },
-          { "description": "Pengukuran konduktivitas listrik" },
-          { "description": "Sensor suhu dan kelembaban" },
-          { "description": "Dosis nutrisi" },
-          { "description": "Kontrol pompa dan lampu" }
-        ],
-        "sensors": [
-          { "purpose": "Mengukur keasaman larutan" },
-          { "purpose": "Mengukur konsentrasi nutrisi" },
-          { "purpose": "Memantau suhu dan kelembaban" },
-          { "purpose": "Mendeteksi kondisi air rendah" }
+      "features": [
+        {
+          "title": "Deteksi Konflik",
+          "description": "Menyoroti penugasan yang tumpang tindih secara otomatis"
+        },
+        {
+          "title": "Penyesuaian Manual",
+          "description": "Pengeditan drag-and-drop setelah pembuatan"
+        },
+        {
+          "title": "Ekspor",
+          "description": "Unduh jadwal sebagai spreadsheet"
+        }
+      ],
+      "codeCaption": "Evaluasi fitness algoritma genetika",
+      "challenges": [
+        {
+          "title": "Pencarian Alur Kode Paling Efisien",
+          "description": "Kode program tidak sekedar diimplementasikan pada algoritma, tetapi juga mempertimbangkan efektivitas eksekusi kode program.",
+          "solution": "Melakukan riset mengenai kode program yang akan diimplementasikan"
+        },
+        {
+          "title": "Penyusunan Pipeline",
+          "description": "alur kode program sangat memengaruhi output. Maka dari itu penyusunan pipeline memerlukan strategi yang lebih",
+          "solution": "Melakukan komparasi terhadap kumpulan strategi yang dikumpulkan"
+        }
+      ],
+      "lessonsLearned": [
+        "Implementasi kode program yang lebih efisien.",
+        "Tata cara penulisan karya ilmiah"
+      ],
+      "result": "Jadwal dapat diimplementasikan dengan tingkat improvisasi 95,84% dengan waktu komputasi sekitar 28 menit.",
+      "futureImprovements": [
+        "Implementasi sistem pada skala sekolah",
+        "Adaptasi ke teknologi yang lebih efisien"
+      ]
+    },
+    "telkomsel-website": {
+      "shortDescription": "Website internal untuk operator telekomunikasi yang menantau stok kuota haji.",
+      "description": "Website lalu lintas tinggi yang menampilkan paket dan promosi telekomunikasi sekaligus memberikan akses layanan akun kepada pelanggan.",
+      "overview": "Telkomsel Website adalah platform web korporat yang dibangun untuk menangani jutaan kunjungan, menampilkan paket, promo, dan dasbor akun dengan waktu muat cepat.",
+      "problem": "Sales berperan sebagai perantara antara perusahaan penyedia paket perjalanan haji dan jamaah dalam menawarkan berbagai pilihan paket yang tersedia. Namun, belum adanya sistem pemantauan yang memadai menyebabkan proses penetapan harga oleh sales kurang terkontrol, sehingga berpotensi terjadi ketidaksesuaian harga yang ditawarkan kepada jamaah.",
+      "objectives": [
+        "Menyediakan laporan penjualan produk secara terstruktur",
+        "Menyediakan riwayat aktivitas pengguna dalam sistem",
+        "Menyediakan informasi transaksi yang dilengkapi dengan dokumentasi foto resi",
+        "Meningkatkan pemantauan terhadap aktivitas sales yang sedang bertugas"
+      ],
+      "features": [
+        {
+          "title": "Dasbor Admin",
+          "description": "Menampilkan informasi-informasi penjualan kuota dan total pendapatan"
+        },
+        {
+          "title": "Manajemen Inventaris",
+          "description": "Pengguna dapat mengatur stok produk dan merchandise"
+        },
+        {
+          "title": "Disposisi Sales",
+          "description": "Supervisor dan admin dapat memberikan lokasi penugasan terhadap sales"
+        },
+        {
+          "title": "Riwayat Transaksi",
+          "description": "Supervisor dan admin dapat melihat riwayat transaksi pengguna."
+        }
+      ],
+      "architecture": {
+        "description": "Arsitektur Model-View-Controller (MVC)",
+        "components": [
+          {
+            "name": "Model",
+            "description": "Memberikan representasi bentuk dari data yang disimpan pada database"
+          },
+          {
+            "name": "View",
+            "description": "Memberikan tampilan visualisasi kepada pengguna"
+          },
+          {
+            "name": "Controller",
+            "description": "Mengatur semua request dan response setiap pengguna mengakses website"
+          }
         ]
-      }
+      },
+      "database": {
+        "schema": "",
+        "tables": [
+          "Menyimpan informasi transaksi"
+        ]
+      },
+      "api": {
+        "endpoints": [
+          "Autentikasi pengguna dan memberikan sesi",
+          "Menampilkan penjualan dan statistik transaksi",
+          "Manajemen data pengguna",
+          "Manajemen data produk",
+          "Manajemen data merchandise",
+          "Manajemen lokasi penugasan sales",
+          "Manajemen penjadwalan sales",
+          "Menampilkan riwayat transaksi",
+          "Membuat transaksi baru",
+          "Menyetujui metode pembayaran transaksi",
+          "Mengunggah bukti traksaksi",
+          "Mengunduh riwayat transaksi",
+          "Menampilkan riyawat perubahan inventaris"
+        ]
+      },
+      "challenges": [
+        {
+          "title": "Perencanaan Implementasi",
+          "description": "pada tahap ini, tim developer memiliki informasi yang sangat minim dalam perencanaan, serta ketiadaan SPKL dalam pembuatan sistem.",
+          "solution": "Membuat perencanaan sementara dengan tim developer lainnya, sehingga dapat mengurangi kesalahan implementasi."
+        },
+        {
+          "title": "Permintaan Pengguna Yang Tidak Konsisten",
+          "description": "Setelah tim developer mengimplementasikan beberapa fitur, pihak pengguna merasa perlu adanya perubahan fitur yang akan atau selesai diimplementasikan.",
+          "solution": "Mencatat semua keperluan dan memberikan kesimpulan pada catatan developer dalam proses implementasi."
+        },
+        {
+          "title": "Optimasi Kueri Database",
+          "description": "Seiring waktu berjalan, data transaksi semakin bertambah. Pemilihan kueri menjadi salah satu hal penting dalam hal performa.",
+          "solution": "Melakukan uji coba untuk mendapatkan kueri dengan performa paling optimal serta menambahkan paginasi jika data terlalu banyak."
+        }
+      ],
+      "lessonsLearned": [
+        "Sikap inisiatif dalam menangani permintaan calon pengguna yang kurang persiapan matang",
+        "Hendaknya membuat dokumen sepemahanan sebelum mengimplementasikan sistem"
+      ]
+    },
+    "reservasi-ruangan-rapat": {
+      "shortDescription": "Sistem reservasi ruangan rapat dengan website internal perusahaan.",
+      "description": "Aplikasi website laravel untuk reservasi ruangan rapat, menamtau jadwal yang diagendakan, dan memanajemen reservasi secara online pada PT. Multi Spunindo Jaya Tbk.",
+      "overview": "Aplikasi website laravel untuk reservasi ruangan rapat, menamtau jadwal yang diagendakan, dan memanajemen reservasi secara online pada PT. Multi Spunindo Jaya Tbk.",
+      "problem": "Pihak resepsionis mengalami kesulitan dalam menentukan ketersediaan ruangan untuk rapat, serta pencatatan manual yang membuat data rawan hilang.",
+      "objectives": [
+        "Menampilkan ketersediaan ruangan",
+        "Mencegah reservasi bentrok",
+        "Memudahkan karyawan memesan dan membatalkan ruangan",
+        "Menyediakan tampilan admin untuk semua reservasi",
+        "Pengelolaan aplikasi reservasi dalam satu website"
+      ],
+      "architecture": {
+        "description": "Arsitektur Model-View-Controller (MVC)",
+        "components": [
+          {
+            "name": "Model",
+            "description": "Memberikan representasi bentuk dari data yang disimpan pada database"
+          },
+          {
+            "name": "View",
+            "description": "Memberikan tampilan visualisasi kepada pengguna"
+          },
+          {
+            "name": "Controller",
+            "description": "Mengatur semua request dan response setiap pengguna mengakses website"
+          }
+        ]
+      },
+      "features": [
+        {
+          "title": "Tampilan Kalender",
+          "description": "Lihat semua ruangan dan pemesanannya pada kalender"
+        },
+        {
+          "title": "Pemesanan Instan",
+          "description": "Reservasi dapat dilakukan tanpa harus mendatangi meja resepsionis"
+        },
+        {
+          "title": "Pencegahan Konflik",
+          "description": "Sistem menolak reservasi yang tumpang tindih secara otomatis"
+        },
+        {
+          "title": "Dasbor Admin",
+          "description": "Kelola ruangan dan tinjau semua informasi pengguna dan reservasi"
+        },
+        {
+          "title": "Notifikasi Email",
+          "description": "Pengguna dapat mengetahui kelanjutan dari proses reservasi melalui email"
+        }
+      ],
+      "database": {
+        "schema": "Penggunaan MySQL dalam penyimpanan seluruh database",
+        "tables": [
+          "Menyimpan setiap reservasi beserta ruangan, pengguna, dan rentang waktunya"
+        ]
+      },
+      "api": {
+        "endpoints": [
+          "Menampilkan halaman berdasarkan modul yang dipilih.",
+          "Menyimpan data baru pada modul yang dipilih.",
+          "Menampilkan halaman tambah, detail, atau edit secara dinamis.",
+          "Memperbarui data pada modul yang dipilih.",
+          "Menghapus data pada modul yang dipilih."
+        ]
+      },
+      "challenges": [
+        {
+          "title": "Penyesuaian Template Kode Program",
+          "description": "Kode program yang digunakan merupakan template dari Argon, tampilan sudah disediakan dan siap digunakan pada konfigurasi.",
+          "solution": "Membaca seluruh alur kode program dengan teliti dan menyimpan konfigurasi tampilan pada database."
+        },
+        {
+          "title": "kehadiran Otoritas Yang Lebih Tinggi",
+          "description": "Dalam melakukan reservasi ruangan, terdapat otoritas yang lebih tinggi dalam perusahaan tersebut. sehingga, dapat melakukan reservasi pada jadwal yang sudah di reservasi pengguna lain.",
+          "solution": "Memberikan hak akses yang lebih tinggi. sehingga, dapat melakukan reservasi ruangan dan dapat mengubah jadwal reservasi pengguna lainnya melalui resepsionis."
+        }
+      ],
+      "lessonsLearned": [
+        "Melakukan diskusi rutin dengan stakeholder setiap minggu untuk mengklarifikasi kebutuhan, memperoleh umpan balik, dan memastikan pengembangan tetap sesuai dengan tujuan proyek.",
+        "Menerapkan prinsip reusable code dengan membuat komponen dan fungsi yang dapat digunakan kembali sehingga pengembangan lebih konsisten, mudah dipelihara, dan mengurangi duplikasi kode.",
+        "Membiasakan penyusunan dokumentasi selama proses pengembangan, termasuk dokumentasi fitur, struktur sistem, dan perubahan implementasi, sehingga memudahkan kolaborasi dan pemeliharaan aplikasi."
+      ],
+      "futureImprovements": [
+        "Menghadirkan fitur real-time dengan laravel-reverb"
+      ]
     }
   }
 }

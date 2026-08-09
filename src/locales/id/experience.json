@@ -4,20 +4,30 @@
   "technologies": "Teknologi",
   "items": {
     "exp-1": {
-      "description": "Memimpin pengembangan backend untuk aplikasi enterprise, merancang arsitektur microservices yang skalabel, dan membimbing developer junior.",
+      "description": "Membantu dosen dalam pelaksanaan praktikum mata kuliah Dasar Pemrograman (Go), Algoritma dan Struktur Data (C++), Jaringan Komputer, serta Dasar Kecerdasan Artifisial (Python).",
       "achievements": [
-        "Merancang dan mengimplementasikan arsitektur microservices yang melayani 1 juta+ pengguna aktif harian",
-        "Mengurangi waktu respons API sebesar 60% melalui strategi optimasi dan caching",
-        "Membangun pipeline CI/CD yang mengurangi waktu deployment dari jam menjadi menit",
-        "Memimpin tim 5 engineer dalam menghadirkan fitur bisnis yang kritis"
+        "Mendampingi mahasiswa selama kegiatan praktikum.",
+        "Memberikan bimbingan dalam penyelesaian tugas dan debugging program.",
+        "Membantu proses evaluasi dan penilaian praktikum.",
+        "Menyusun serta menjelaskan materi praktikum kepada mahasiswa."
       ]
     },
     "exp-2": {
-      "description": "Mengembangkan aplikasi web full-stack untuk berbagai klien, dari MVP hingga sistem siap produksi.",
+      "description": "Mengembangkan website internal perusahaan sebagai Full Stack Developer menggunakan Laravel untuk memantau penjualan kuota internet dan merchandise jamaah haji, serta melakukan deployment dan konfigurasi aplikasi pada VPS.",
       "achievements": [
-        "Membangun sistem booking yang menangani 10.000+ transaksi bulanan",
-        "Mengimplementasikan sistem notifikasi real-time menggunakan WebSocket",
-        "Membuat rangkaian pengujian otomatis dengan cakupan kode 85%"
+        "Mengembangkan fitur frontend dan backend menggunakan Laravel.",
+        "Melakukan deployment aplikasi ke VPS.",
+        "Melakukan konfigurasi server Linux.",
+        "Berkolaborasi dengan tim Sistem Informasi dalam pengembangan aplikasi internal."
+      ]
+    },
+    "exp-3": {
+      "description": "Mengembangkan antarmuka website reservasi ruang meeting menggunakan Laravel sebagai Frontend Developer, mulai dari penyusunan blueprint, implementasi fitur, hingga tahap development sesuai kebutuhan perusahaan.",
+      "achievements": [
+        "Merancang blueprint halaman aplikasi.",
+        "Mengimplementasikan antarmuka pengguna menggunakan Laravel Blade.",
+        "Berkolaborasi dengan tim MIS selama proses pengembangan.",
+        "Menyesuaikan implementasi berdasarkan kebutuhan pengguna."
       ]
     }
   }

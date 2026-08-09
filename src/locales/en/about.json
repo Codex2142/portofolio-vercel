@@ -4,6 +4,7 @@
   "contactInfo": "Contact Information",
   "labels": {
     "email": "Email",
+    "phone": "Phone",
     "location": "Location"
   }
 }
