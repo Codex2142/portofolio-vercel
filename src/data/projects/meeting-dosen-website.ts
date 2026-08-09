@@ -7,9 +7,6 @@ export const meetingDosenWebsiteProject: ProjectMeta = {
     featured: true,
     thumbnail: '/images/projects/meeting-dosen-website/thumb.svg',
     images: [
-        '/images/projects/meeting-dosen-website/schedule.svg',
-        '/images/projects/meeting-dosen-website/booking.svg',
-        '/images/projects/meeting-dosen-website/notif.svg',
     ],
     startDate: '2026-07',
     endDate: '',

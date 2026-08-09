@@ -1,7 +1,7 @@
 {
   "list": {
     "title": "Projects",
-    "description": "A collection of engineering projects showcasing backend development and Artificial Intelligence development."
+    "description": "Projects I Have Worked On"
   },
   "detail": {
     "backToProjects": "Back to Projects",
@@ -289,7 +289,7 @@
         "Implementing more efficient program code.",
         "How to write scientific papers."
       ],
-      "result": "The timetable can be implemented with a 95.84% feasibility rate, with a computing time of around 28 minutes.",
+      "result": "The timetable can be generated with a feasibility rate of 95.84% in approximately 28 minutes. The computation time is longer than that of the baseline model due to the additional mechanisms introduced to maximize the scheduling optimization process.",
       "futureImprovements": [
         "Implement the system on a school-wide scale",
         "Adapt to more efficient technologies"

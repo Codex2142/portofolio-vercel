@@ -1,7 +1,7 @@
 {
   "list": {
     "title": "Proyek",
-    "description": "Kumpulan proyek engineering yang menampilkan pengembangan backend, dan Pengembangan Kecerdasan Buatan"
+    "description": "Beberapa proyek yang pernah dikerjakan."
   },
   "detail": {
     "backToProjects": "Kembali ke Proyek",
@@ -289,7 +289,7 @@
         "Implementasi kode program yang lebih efisien.",
         "Tata cara penulisan karya ilmiah"
       ],
-      "result": "Jadwal dapat diimplementasikan dengan tingkat improvisasi 95,84% dengan waktu komputasi sekitar 28 menit.",
+      "result": "Jadwal dapat diimplementasikan dengan tingkat improvisasi 95,84% dengan waktu komputasi sekitar 28 menit. Lebih lambat dibandingkan base model dikarenakan terdapat mekanisme tambahan untuk memaksimalkan proses optimasi penjadwalan.",
       "futureImprovements": [
         "Implementasi sistem pada skala sekolah",
         "Adaptasi ke teknologi yang lebih efisien"
@@ -382,8 +382,11 @@
         }
       ],
       "lessonsLearned": [
-        "Sikap inisiatif dalam menangani permintaan calon pengguna yang kurang persiapan matang",
-        "Hendaknya membuat dokumen sepemahanan sebelum mengimplementasikan sistem"
+        "Sikap inisiatif dalam menangani permintaan calon pengguna yang kurang persiapan matang.",
+        "Hendaknya membuat dokumen sepemahanan sebelum mengimplementasikan sistem."
+      ],
+      "futureImprovements": [
+        "INI NANTI DIISI"
       ]
     },
     "reservasi-ruangan-rapat": {

@@ -348,7 +348,7 @@ export function ProjectDetail() {
       ) : null,
     lessonsLearned:
       content.lessonsLearned.length > 0 ? (
-        <section id="lessons" className="mb-12 scroll-mt-24">
+        <section id="lessonsLearned" className="mb-12 scroll-mt-24">
           <h2 className="flex items-center gap-2">
             <Book className="h-5 w-5 text-accent" />
             {t('projects.detail.sections.lessons')}
@@ -362,7 +362,7 @@ export function ProjectDetail() {
       ) : null,
     futureImprovements:
       content.futureImprovements.length > 0 ? (
-        <section id="future" className="mb-12 scroll-mt-24">
+        <section id="futureImprovements" className="mb-12 scroll-mt-24">
           <h2 className="flex items-center gap-2">
             <TrendingUp className="h-5 w-5 text-accent" />
             {t('projects.detail.sections.future')}
@@ -376,7 +376,7 @@ export function ProjectDetail() {
       ) : null,
     iotDetails:
       content.iotDetails ? (
-        <section id="iot" className="mb-12 scroll-mt-24">
+        <section id="iotDetails" className="mb-12 scroll-mt-24">
           <h2 className="flex items-center gap-2">
             <Cpu className="h-5 w-5 text-accent" />
             {t('projects.detail.sections.iot')}
