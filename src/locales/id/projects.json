@@ -298,7 +298,7 @@
     "telkomsel-website": {
       "shortDescription": "Website internal untuk operator telekomunikasi yang menantau stok kuota haji.",
       "description": "Website lalu lintas tinggi yang menampilkan paket dan promosi telekomunikasi sekaligus memberikan akses layanan akun kepada pelanggan.",
-      "overview": "Telkomsel Website adalah platform web korporat yang dibangun untuk menangani jutaan kunjungan, menampilkan paket, promo, dan dasbor akun dengan waktu muat cepat.",
+      "overview": "Website internal untuk operator telekomunikasi yang digunakan untuk memantau ketersediaan stok paket kuota haji, mengelola transaksi penjualan, serta mendukung aktivitas operasional sales.",
       "problem": "Sales berperan sebagai perantara antara perusahaan penyedia paket perjalanan haji dan jamaah dalam menawarkan berbagai pilihan paket yang tersedia. Namun, belum adanya sistem pemantauan yang memadai menyebabkan proses penetapan harga oleh sales kurang terkontrol, sehingga berpotensi terjadi ketidaksesuaian harga yang ditawarkan kepada jamaah.",
       "objectives": [
         "Menyediakan laporan penjualan produk secara terstruktur",
@@ -386,7 +386,7 @@
         "Hendaknya membuat dokumen sepemahanan sebelum mengimplementasikan sistem."
       ],
       "futureImprovements": [
-        "INI NANTI DIISI"
+        "Melakukan koordinasi dengan pihak pengguna sehingga waktu pengerjaan diharapkan lebih efisien karena sudha melalui tahap fiksasi dengan tim developer."
       ]
     },
     "reservasi-ruangan-rapat": {

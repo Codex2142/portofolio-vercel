@@ -9,6 +9,7 @@ import enCertification from '@/locales/en/certification.json'
 import enContact from '@/locales/en/contact.json'
 import enResume from '@/locales/en/resume.json'
 import enPdf from '@/locales/en/pdf.json'
+import enEducation from '@/locales/en/education.json'
 import idCommon from '@/locales/id/common.json'
 import idHome from '@/locales/id/home.json'
 import idAbout from '@/locales/id/about.json'
@@ -19,6 +20,7 @@ import idCertification from '@/locales/id/certification.json'
 import idContact from '@/locales/id/contact.json'
 import idResume from '@/locales/id/resume.json'
 import idPdf from '@/locales/id/pdf.json'
+import idEducation from '@/locales/id/education.json'
 
 export type Language = 'en' | 'id'
 
@@ -43,6 +45,7 @@ const dictionaries: Record<Language, Dict> = {
     contact: enContact,
     resume: enResume,
     pdf: enPdf,
+    education: enEducation,
   },
   id: {
     common: idCommon,
@@ -55,6 +58,7 @@ const dictionaries: Record<Language, Dict> = {
     contact: idContact,
     resume: idResume,
     pdf: idPdf,
+    education: idEducation,
   },
 }
 

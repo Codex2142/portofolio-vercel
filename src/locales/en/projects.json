@@ -298,7 +298,7 @@
     "telkomsel-website": {
       "shortDescription": "Internal website for telecommunication operators that monitors the hajj quota stock.",
       "description": "A high-traffic website that displays telecom packages and promotions while providing customers access to their account services.",
-      "overview": "Telkomsel Website is a corporate web platform built to handle millions of visits, displaying packages, promos, and account dashboards with fast load times.",
+      "overview": "An internal web application for a telecommunications operator, designed to monitor Hajj data package inventory, manage sales transactions, and support sales operations.",
       "problem": "Sales act as the intermediary between the hajj travel package provider and the pilgrims in offering the available package options. However, the absence of an adequate monitoring system causes the pricing process by sales to be less controlled, so there is a potential mismatch in the price offered to the pilgrims.",
       "objectives": [
         "Provide structured product sales reports",

@@ -5,6 +5,7 @@ export const meetingDosenWebsiteProject: ProjectMeta = {
     title: 'Informatics Lecturer Appointment System',
     status: 'in-progress',
     featured: true,
+  role: 'Full Stack Developer',
     thumbnail: '/images/projects/meeting-dosen-website/thumb.svg',
     images: [
     ],

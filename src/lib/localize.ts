@@ -8,6 +8,8 @@ import type {
   SkillData,
   Publication,
   PublicationData,
+  Education,
+  EducationData,
   Project,
   ProjectMeta,
   ProjectContent,
@@ -23,6 +25,14 @@ export interface I18nApi {
   tArr: (key: string, params?: Record<string, string | number>) => string[]
   has: (key: string) => boolean
   len: (key: string) => number
+}
+
+export function pick(en: string, id?: string, lang?: Language): string {
+  return lang === 'id' && id ? id : en
+}
+
+export function pickArr(en: string[], id?: string[], lang?: Language): string[] {
+  return lang === 'id' && id && id.length === en.length ? id : en
 }
 
 export function localizeProfile(data: ProfileData, api: I18nApi): Profile {
@@ -56,6 +66,13 @@ export function localizePublication(data: PublicationData, api: I18nApi): Public
   }
 }
 
+export function localizeEducation(data: EducationData, api: I18nApi): Education {
+  return {
+    ...data,
+    description: api.t(data.descriptionKey),
+  }
+}
+
 export function buildProject(meta: ProjectMeta, api: I18nApi): Project {
   const prefix = meta.contentKey
   const hasSection = (s: ProjectSection) => meta.sections && meta.sections.includes(s)
@@ -67,7 +84,7 @@ export function buildProject(meta: ProjectMeta, api: I18nApi): Project {
     features: Array.from({ length: api.len(`${prefix}.features`) }, (_, i) => ({
       title: api.t(`${prefix}.features.${i}.title`),
       description: api.t(`${prefix}.features.${i}.description`),
-      status: meta.featureStatuses?.[i] || 'planned', // Fallback to 'planned'
+      status: meta.featureStatuses?.[i] || 'planned',
     })),
     challenges: Array.from({ length: api.len(`${prefix}.challenges`) }, (_, i) => ({
       title: api.t(`${prefix}.challenges.${i}.title`),
@@ -76,6 +93,10 @@ export function buildProject(meta: ProjectMeta, api: I18nApi): Project {
     })),
     lessonsLearned: api.tArr(`${prefix}.lessonsLearned`),
     futureImprovements: api.tArr(`${prefix}.futureImprovements`),
+  }
+
+  if (hasSection('result')) {
+    content.result = api.t(`${prefix}.result`)
   }
 
   if (hasSection('architecture')) {
@@ -124,10 +145,6 @@ export function buildProject(meta: ProjectMeta, api: I18nApi): Project {
     content.performance = meta.performance
   }
 
-  if (hasSection('result')) {
-    content.result = api.t(`${prefix}.result`)
-  }
-
   if (hasSection('iotDetails') && meta.iotDetails) {
     const iotDetails: IoTDetails = {
       hardware:
@@ -158,6 +175,8 @@ export function buildProject(meta: ProjectMeta, api: I18nApi): Project {
     description: api.t(`${prefix}.description`),
     status: meta.status,
     featured: meta.featured,
+    isNDA: meta.isNDA,
+    role: meta.role,
     thumbnail: meta.thumbnail,
     images: meta.images,
     startDate: meta.startDate,

@@ -3,11 +3,18 @@
   "description": "Unduh resume profesional saya dalam format PDF, dioptimalkan untuk sistem ATS.",
   "download": "Unduh Resume PDF",
   "preparing": "Menyiapkan PDF...",
+  "fileName": "Resume Bahasa Indonesia",
+  "ndaNotice": "Proyek bersifat rahasia — detail implementasi, data produksi, dan spesifikasi sistem internal tidak diungkapkan secara publik.",
+  "roleLabel": "Peran",
+  "techLabel": "Teknologi",
+  "keyFeatures": "Fitur Utama",
   "sections": {
-    "summary": "Ringkasan Profesional",
-    "experience": "Pengalaman",
-    "skills": "Keahlian",
-    "projects": "Proyek Unggulan",
-    "contact": "Kontak"
+    "summary": "RINGKASAN",
+    "skills": "KETERAMPILAN TEKNIS",
+    "projects": "PROYEK TERPILIH",
+    "publications": "PUBLIKASI",
+    "education": "PENDIDIKAN",
+    "experience": "PENGALAMAN",
+    "contact": "KONTAK & PORTOFOLIO"
   }
 }

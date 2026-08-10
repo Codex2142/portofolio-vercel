@@ -51,15 +51,17 @@
   },
   "skillCategory": {
     "languages": "Programming Languages",
-    "backend": "Backend Frameworks",
+    "backend": "Backend",
+    "frontend": "Frontend",
     "database": "Database",
+    "devops": "DevOps & Tools",
     "cloudDevops": "Cloud & DevOps",
     "aiMl": "AI / ML",
     "iot": "IoT"
   },
   "profile": {
     "bio": "A 22-year-old graduate of the Informatics program at Telkom University Surabaya with an interest in web development and Artificial Intelligence. Experienced in developing scheduling optimization projects, intelligent decision support systems based on Python, and company internal web applications using the Laravel framework. Skilled in programming, web application development, data analysis, and writing technical documentation. Additionally, experience as a teaching assistant has strengthened communication skills, team collaboration, and the ability to deliver material effectively. Known as an individual with strong problem-solving abilities, capable of quickly adapting to new technologies and work environments, and driven by a high willingness to learn. Ready to contribute professionally to support the achievement of organizational goals.",
-    "summary": "I have experience developing Laravel-based internal applications, serving as a Teaching Assistant, conducting research on scheduling optimization using metaheuristic algorithms, and building software solutions in the fields of Backend Engineering and Artificial Intelligence."
+    "summary": "I have experience in software development, with a focus on Backend Engineering and Laravel-based applications, as well as Artificial Intelligence through research on scheduling optimization using metaheuristic algorithms. In addition to my technical experience, I have worked as a Teaching Assistant, strengthening my skills in communication, collaboration, and explaining technical concepts."
   },
   "loading": "Loading...",
   "externalLink": {

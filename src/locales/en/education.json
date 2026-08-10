@@ -1,0 +1,8 @@
+{
+  "title": "Education",
+  "items": {
+    "edu-1": {
+      "description": "Bachelor of Informatics, focused on software engineering and artificial intelligence. Thesis: \"Hybrid Genetic Algorithm and Grey Wolf Optimizer for School Timetabling Optimization\"."
+    }
+  }
+}

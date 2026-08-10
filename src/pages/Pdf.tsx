@@ -13,8 +13,7 @@ import { useLocalizedData } from '@/hooks/useLocalizedData'
 export function Pdf() {
   const [loading, setLoading] = useState(false)
   const { t, language, tArr } = useLanguage()
-  const { profile, experiences, skills, projects } = useLocalizedData()
-  const featuredProjects = projects.filter((p) => p.featured)
+  const { profile, experiences, skills, publications, education, projects } = useLocalizedData()
 
   const pdfDocument = useMemo(
     () => (
@@ -22,14 +21,22 @@ export function Pdf() {
         profile={profile}
         experiences={experiences}
         skills={skills}
-        projects={featuredProjects}
+        publications={publications}
+        education={education}
+        projects={projects}
         labels={{
           summary: t('pdf.sections.summary'),
           experience: t('pdf.sections.experience'),
           skills: t('pdf.sections.skills'),
           projects: t('pdf.sections.projects'),
+          publications: t('pdf.sections.publications'),
+          education: t('pdf.sections.education'),
           contact: t('pdf.sections.contact'),
           present: t('home.present'),
+          ndaNotice: t('pdf.ndaNotice'),
+          roleLabel: t('pdf.roleLabel'),
+          techLabel: t('pdf.techLabel'),
+          keyFeatures: t('pdf.keyFeatures'),
         }}
       />
     ),
@@ -44,7 +51,7 @@ export function Pdf() {
       const url = URL.createObjectURL(blob)
       const link = document.createElement('a')
       link.href = url
-      link.download = `${profile.name.replace(/\s+/g, '-')}-Resume-${language.toUpperCase()}.pdf`
+      link.download = `${t('pdf.fileName')}.pdf`
       document.body.appendChild(link)
       link.click()
       document.body.removeChild(link)
@@ -69,7 +76,7 @@ export function Pdf() {
           >
             <FileText className="mx-auto mb-6 h-16 w-16 text-accent" />
             <h1 className="mb-4 text-4xl font-bold">{t('pdf.title')}</h1>
-            <p className="mb-8 text-lg text-secondary ">
+            <p className="mb-8 text-lg text-secondary">
               {t('pdf.description')}
             </p>
 
@@ -80,9 +87,9 @@ export function Pdf() {
               </Button>
             </div>
 
-            <div className="rounded-lg border border-border bg-muted/5 p-6 text-left  ">
+            <div className="rounded-lg border border-border bg-muted/5 p-6 text-left">
               <h2 className="mb-4 text-xl font-semibold">{t('resume.contents')}</h2>
-              <ul className="space-y-2 text-secondary ">
+              <ul className="space-y-2 text-secondary">
                 {tArr('resume.items').map((item) => (
                   <li key={item}>✓ {item}</li>
                 ))}

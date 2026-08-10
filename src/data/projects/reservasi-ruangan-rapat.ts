@@ -5,6 +5,8 @@ export const reservasiRuanganRapatProject: ProjectMeta = {
   title: 'Meeting Room Booking System',
   status: 'completed',
   featured: true,
+  isNDA: true,
+  role: 'Frontend Developer',
   thumbnail: '/images/projects/reservasi-ruangan-rapat/thumb.svg',
   images: [
     '/images/projects/NDA-project-privacy.svg'

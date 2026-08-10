@@ -5,6 +5,7 @@ export const airMinumWebsiteProject: ProjectMeta = {
   title: 'Drinking Water Sales Management System',
   status: 'completed',
   featured: true,
+  role: 'Full Stack Developer',
   thumbnail: '/images/projects/manajemen-air-minum-website/dashboard-site.png',
   images: [
     '/images/projects/manajemen-air-minum-website/dashboard-site.png',

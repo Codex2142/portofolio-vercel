@@ -5,6 +5,8 @@ export const schoolTimetablingProject: ProjectMeta = {
   title: 'School Timetabling Optimization',
   status: 'completed',
   featured: true,
+  isNDA: true,
+  role: 'Researcher & Algorithm Developer',
   thumbnail: '/images/projects/school-timetabling/optimization-pipeline.png',
   images: [
     '/images/projects/school-timetabling/optimization-pipeline.png',

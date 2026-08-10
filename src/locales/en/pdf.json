@@ -3,11 +3,18 @@
   "description": "Download my professional resume in PDF format, optimized for ATS systems.",
   "download": "Download Resume PDF",
   "preparing": "Preparing PDF...",
+  "fileName": "English Resume",
+  "ndaNotice": "Confidential project — detailed implementation, production data, and internal system specifications are not publicly disclosed.",
+  "roleLabel": "Role",
+  "techLabel": "Technologies",
+  "keyFeatures": "Key Features",
   "sections": {
-    "summary": "Professional Summary",
-    "experience": "Experience",
-    "skills": "Skills",
-    "projects": "Featured Projects",
-    "contact": "Contact"
+    "summary": "SUMMARY",
+    "skills": "TECHNICAL SKILLS",
+    "projects": "SELECTED PROJECTS",
+    "publications": "PUBLICATIONS",
+    "education": "EDUCATION",
+    "experience": "EXPERIENCE",
+    "contact": "CONTACT & PORTFOLIO"
   }
 }

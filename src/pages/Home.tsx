@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/Button'
 import { Section } from '@/components/ui/Section'
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/Card'
 import { Badge } from '@/components/ui/Badge'
+import { SkillsSection } from '@/components/common/SkillsSection'
 import { useLanguage } from '@/hooks/useLanguage'
 import { useLocalizedData } from '@/hooks/useLocalizedData'
 import type { ProjectStatus } from '@/types'
@@ -17,7 +18,6 @@ export function Home() {
   const { t } = useLanguage()
   const { profile, experiences, skills, publications, projects } = useLocalizedData()
   const featuredProjects = projects.filter((p) => p.featured)
-  const levelKey = (level: string) => `common.skillLevel.${level}`
 
   const statusLabel = (status: ProjectStatus) =>
     status === 'completed'
@@ -249,25 +249,7 @@ export function Home() {
               transition={{ duration: 0.5 }}
             >
               <h2 className="mb-12 text-3xl font-bold text-center md:text-4xl">{t('home.skills')}</h2>
-              <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-                {skills.map((skillCategory) => (
-                  <Card key={skillCategory.category}>
-                    <CardHeader>
-                      <CardTitle>{skillCategory.category}</CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                      <ul className="space-y-2">
-                        {skillCategory.items.map((item) => (
-                          <li key={item.name} className="flex items-center justify-between">
-                            <span className="font-medium">{item.name}</span>
-                            <Badge variant="default">{t(levelKey(item.level))}</Badge>
-                          </li>
-                        ))}
-                      </ul>
-                    </CardContent>
-                  </Card>
-                ))}
-              </div>
+              <SkillsSection skills={skills} />
             </motion.div>
           </Container>
         </Section>

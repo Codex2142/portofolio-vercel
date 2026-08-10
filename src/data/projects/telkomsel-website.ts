@@ -5,6 +5,8 @@ export const telkomselWebsiteProject: ProjectMeta = {
   title: 'Telkomsel Hajj Quota & Merchandise Management System',
   status: 'completed',
   featured: true,
+  isNDA: true,
+  role: 'Full-Stack Developer',
   thumbnail: '/images/projects/telkomsel-website/merchandise-index-site.png',
   images: [
     '/images/projects/telkomsel-website/login-page.png',

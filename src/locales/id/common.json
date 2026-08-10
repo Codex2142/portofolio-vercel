@@ -51,15 +51,17 @@
   },
   "skillCategory": {
     "languages": "Bahasa Pemrograman",
-    "backend": "Framework Backend",
+    "backend": "Backend",
+    "frontend": "Frontend",
     "database": "Database",
+    "devops": "DevOps & Alat",
     "cloudDevops": "Cloud & DevOps",
     "aiMl": "AI/ML",
     "iot": "IoT"
   },
   "profile": {
     "bio": "Alumni mahasiswa Informatika Universitas Telkom Surabaya berusia 22 tahun. yang memiliki ketertarikan pada bidang pengembangan web dan kecerdasan buatan (Artificial Intelligence). Berpengalaman mengembangkan proyek optimasi penjadwalan, sistem pendukung  keputusan cerdas berbasis Python, serta aplikasi web internal perusahaan menggunakan framework Laravel. Memiliki  kompetensi dalam pemrograman, pengembangan aplikasi web, analisis data, dan penyusunan dokumentasi teknis.  Selain itu, memiliki pengalaman sebagai asisten dosen yang memperkuat kemampuan komunikasi, kolaborasi tim, serta  penyampaian materi secara efektif. Dikenal sebagai individu yang memiliki kemampuan pemecahan masalah, cepat  beradaptasi dengan teknologi dan lingkungan kerja baru, serta memiliki semangat belajar yang tinggi. Siap memberikan  kontribusi secara profesional dalam mendukung pencapaian tujuan organisasi. ",
-    "summary": "Saya memiliki pengalaman mengembangkan aplikasi internal berbasis Laravel, menjadi Asisten Dosen, melakukan penelitian optimasi penjadwalan menggunakan algoritma metaheuristik, serta membangun solusi perangkat lunak di bidang Backend Engineering, serta Artificial Intelligence."
+    "summary": "Saya memiliki pengalaman dalam pengembangan perangkat lunak dengan fokus pada Backend Engineering dan aplikasi berbasis Laravel, serta pengalaman dalam Artificial Intelligence melalui penelitian optimasi penjadwalan menggunakan algoritma metaheuristik. Selain pengalaman teknis, saya juga memiliki pengalaman sebagai Asisten Dosen yang memperkuat kemampuan dalam komunikasi, kolaborasi, dan penyampaian konsep teknis."
   },
   "loading": "Memuat...",
   "externalLink": {

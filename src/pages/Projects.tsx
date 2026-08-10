@@ -73,7 +73,7 @@ export function Projects() {
                       )}
                     </div>
                   </CardContent>
-                  <CardFooter className="p-4 border-t border-border  mt-4">
+                  <CardFooter className="p-4 mt-4 border-t border-border">
                     <Button asChild className="w-full">
                       <Link to={`/project/${project.slug}`}>{t('common.buttons.viewCaseStudy')}</Link>
                     </Button>

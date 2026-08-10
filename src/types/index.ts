@@ -23,6 +23,17 @@ export interface SocialLinks {
   phone?: string
 }
 
+export interface EducationData {
+  id: string
+  institution: string
+  field: string
+  descriptionKey: string
+}
+
+export interface Education extends Omit<EducationData, 'descriptionKey'> {
+  description: string
+}
+
 export interface Experience {
   id: string
   company: string
@@ -53,8 +64,7 @@ export interface SkillData extends Omit<Skill, 'category'> {
 
 export interface SkillItem {
   name: string
-  level: 'beginner' | 'intermediate' | 'advanced' | 'expert'
-  years?: number
+  icon?: string
 }
 
 export interface Publication {
@@ -81,6 +91,8 @@ export interface Project {
   description: string
   status: ProjectStatus
   featured: boolean
+  isNDA?: boolean
+  role?: string
   thumbnail?: string
   images?: string[]
   startDate: string
@@ -120,6 +132,8 @@ export interface ProjectMeta {
   title: string
   status: ProjectStatus
   featured: boolean
+  isNDA?: boolean
+  role?: string
   thumbnail?: string
   images?: string[]
   startDate: string

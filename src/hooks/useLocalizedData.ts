@@ -4,6 +4,7 @@ import {
   localizeExperience,
   localizeSkill,
   localizePublication,
+  localizeEducation,
   buildProject,
   type I18nApi,
 } from '@/lib/localize'
@@ -11,6 +12,7 @@ import { profile } from '@/data/profile'
 import { experiences } from '@/data/experience'
 import { skills } from '@/data/skills'
 import { publications } from '@/data/publication'
+import { education } from '@/data/education'
 import { projects, getProjectMetaBySlug } from '@/data/projects'
 
 function useI18nApi(): I18nApi {
@@ -25,6 +27,7 @@ export function useLocalizedData() {
     experiences: experiences.map((exp) => localizeExperience(exp, api)),
     skills: skills.map((skill) => localizeSkill(skill, api)),
     publications: publications.map((pub) => localizePublication(pub, api)),
+    education: education.map((edu) => localizeEducation(edu, api)),
     projects: projects.map((project) => buildProject(project, api)),
   }
 }
